@@ -5,8 +5,8 @@
 | 과정 | 장 수 | 내용 |
 |---|:---:|---|
 | [Python 기초](python/README.md) | 11 | 프로그래밍을 처음 배우는 사람을 위한 파이썬 기초. 출력과 변수부터 함수, 클래스, 파일·모듈, 클래스 타입 체크까지. 📕 [통합 교안 PDF](python/Python_%EA%B8%B0%EC%B4%88_%ED%86%B5%ED%95%A9%EA%B5%90%EC%95%88.pdf) |
-| [NumPy 기초](numpy/README.md) | 6 | 숫자 데이터를 빠르게 계산하는 배열 라이브러리. 배열 만들기부터 인덱싱, 브로드캐스팅, 통계, 난수까지. 📕 [통합 교안 PDF](numpy/NumPy_%EA%B8%B0%EC%B4%88_%ED%86%B5%ED%95%A9%EA%B5%90%EC%95%88.pdf) |
-| [pandas 기초](pandas/README.md) | 8 | 표(행과 열) 데이터를 분석하는 라이브러리. Series, DataFrame부터 필터, 그룹 집계, 합치기, 외부 CSV 파일(한글 엑셀·여러 파일·큰 파일·URL) 처리까지. 📕 [통합 교안 PDF](pandas/pandas_%EA%B8%B0%EC%B4%88_%ED%86%B5%ED%95%A9%EA%B5%90%EC%95%88.pdf) |
+| [NumPy 기초](numpy/README.md) | 7 | 숫자 데이터를 빠르게 계산하는 배열 라이브러리. 배열 만들기부터 인덱싱, 브로드캐스팅, 통계, 난수, 사진을 배열로 다루기까지. 📕 [통합 교안 PDF](numpy/NumPy_%EA%B8%B0%EC%B4%88_%ED%86%B5%ED%95%A9%EA%B5%90%EC%95%88.pdf) |
+| [pandas 기초](pandas/README.md) | 10 | 표(행과 열) 데이터를 분석하는 라이브러리. Series, DataFrame부터 필터, 그룹 집계, 합치기, 외부 CSV 파일(한글 엑셀·여러 파일·큰 파일·URL) 처리, 분석용 전처리(이상치 · 원-핫 · 상관), 타이타닉 미니 EDA까지. 📕 [통합 교안 PDF](pandas/pandas_%EA%B8%B0%EC%B4%88_%ED%86%B5%ED%95%A9%EA%B5%90%EC%95%88.pdf) |
 | [데이터 시각화 (matplotlib · seaborn)](visualization/README.md) | 6 | 데이터를 그래프로. matplotlib 기초와 꾸미기, pandas 연동, seaborn 통계 그래프, 탐색적 데이터 분석(EDA) 보고서까지. 모든 교안에 실행 결과 그래프 이미지 포함. 📕 [통합 교안 PDF](visualization/%EC%8B%9C%EA%B0%81%ED%99%94_%EA%B8%B0%EC%B4%88_%ED%86%B5%ED%95%A9%EA%B5%90%EC%95%88.pdf) |
 | [AI 딥러닝 (Keras · OpenCV · YOLO)](ai_deep_learning/README.md) | 8 | AI 개념부터 객체 탐지 프로젝트까지. 머신러닝 기초(scikit-learn), Keras 딥러닝 · CNN · 전이 학습, OpenCV 영상 처리, 객체 탐지 개념(IoU · NMS · mAP), 윈도우 labelImg 레이블링과 YOLO 데이터셋, YOLO 학습 · 추론, FastAPI + HTML/CSS 서빙과 팀 프로젝트 가이드까지. 📕 [통합 교안 PDF](ai_deep_learning/AI_%EB%94%A5%EB%9F%AC%EB%8B%9D_%ED%86%B5%ED%95%A9%EA%B5%90%EC%95%88.pdf) |
 | [HTML · CSS (시맨틱 화면 구도)](html_css/README.md) | 10 | AI 서비스 화면을 직접 만들기. HTML 기초 · 폼, ⭐ 시맨틱 태그로 화면 구도 잡기(4개 장: 이해 · 기본 패턴 · 실전 페이지 5종 · Grid areas), CSS 박스 모델 · Flexbox · Grid, 종합 프로젝트 페이지, FastAPI 서버와 연결까지. 모든 예제 W3C 검사 통과, 브라우저 렌더링 화면 포함. 📕 [통합 교안 PDF](html_css/HTML_CSS_%ED%86%B5%ED%95%A9%EA%B5%90%EC%95%88.pdf) |
@@ -16,7 +16,7 @@
 
 ## 📥 교안 한 번에 받기
 
-- [교안_전체.zip](교안_전체.zip) — 66개 Word 교안 전체 (파일 화면에서 오른쪽 위 다운로드 ⬇ 버튼)
+- [교안_전체.zip](교안_전체.zip) — 69개 Word 교안 전체 (파일 화면에서 오른쪽 위 다운로드 ⬇ 버튼)
 
 ## 🧩 오후 자율 학습 — 연습문제 혼자 풀기
 
@@ -34,7 +34,7 @@
 
 ```mermaid
 flowchart LR
-  P["Python 기초<br/>11장"] --> N["NumPy<br/>6장"] --> D["pandas<br/>8장"] --> V["시각화<br/>6장"] --> A["AI 딥러닝 1 ~ 7장<br/>Keras · OpenCV · YOLO"]
+  P["Python 기초<br/>11장"] --> N["NumPy<br/>7장"] --> D["pandas<br/>10장"] --> V["시각화<br/>6장"] --> A["AI 딥러닝 1 ~ 7장<br/>Keras · OpenCV · YOLO"]
   H["HTML · CSS<br/>10장"] --> J["JavaScript<br/>10장"] --> F["FastAPI<br/>초급 8장"] --> B["DB 입문 (PostgreSQL)<br/>9장 · 별도 저장소"]
   A --> X["AI 8장<br/>YOLO 서빙 · 팀 프로젝트"]
   F --> X
@@ -70,6 +70,7 @@ flowchart LR
 | 04 | [배열 형태 바꾸기 · 합치기 · 나누기](numpy/04_%EB%B0%B0%EC%97%B4_%ED%98%95%ED%83%9C_%EB%B0%94%EA%BE%B8%EA%B8%B0/) | [📘](numpy/04_%EB%B0%B0%EC%97%B4_%ED%98%95%ED%83%9C_%EB%B0%94%EA%BE%B8%EA%B8%B0/04_%EB%B0%B0%EC%97%B4_%ED%98%95%ED%83%9C_%EB%B0%94%EA%BE%B8%EA%B8%B0_%EA%B5%90%EC%95%88.docx) | [💡 힌트](numpy/04_%EB%B0%B0%EC%97%B4_%ED%98%95%ED%83%9C_%EB%B0%94%EA%BE%B8%EA%B8%B0/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
 | 05 | [통계와 집계](numpy/05_%ED%86%B5%EA%B3%84%EC%99%80_%EC%A7%91%EA%B3%84/) | [📘](numpy/05_%ED%86%B5%EA%B3%84%EC%99%80_%EC%A7%91%EA%B3%84/05_%ED%86%B5%EA%B3%84%EC%99%80_%EC%A7%91%EA%B3%84_%EA%B5%90%EC%95%88.docx) | [💡 힌트](numpy/05_%ED%86%B5%EA%B3%84%EC%99%80_%EC%A7%91%EA%B3%84/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
 | 06 | [난수와 실전 예제](numpy/06_%EB%82%9C%EC%88%98%EC%99%80_%EC%8B%A4%EC%A0%84%EC%98%88%EC%A0%9C/) | [📘](numpy/06_%EB%82%9C%EC%88%98%EC%99%80_%EC%8B%A4%EC%A0%84%EC%98%88%EC%A0%9C/06_%EB%82%9C%EC%88%98%EC%99%80_%EC%8B%A4%EC%A0%84%EC%98%88%EC%A0%9C_%EA%B5%90%EC%95%88.docx) | [💡 힌트](numpy/06_%EB%82%9C%EC%88%98%EC%99%80_%EC%8B%A4%EC%A0%84%EC%98%88%EC%A0%9C/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 07 | [이미지도 배열 — 사진 자르기 · 뒤집기 · 밝기 · 흑백](numpy/07_%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%8F%84_%EB%B0%B0%EC%97%B4/) | [📘](numpy/07_%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%8F%84_%EB%B0%B0%EC%97%B4/07_%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%8F%84_%EB%B0%B0%EC%97%B4_%EA%B5%90%EC%95%88.docx) | [💡 힌트](numpy/07_%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%8F%84_%EB%B0%B0%EC%97%B4/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
 
 ### pandas 기초
 
@@ -83,6 +84,8 @@ flowchart LR
 | 06 | [데이터 합치기 — concat · merge](pandas/06_%EB%8D%B0%EC%9D%B4%ED%84%B0_%ED%95%A9%EC%B9%98%EA%B8%B0/) | [📘](pandas/06_%EB%8D%B0%EC%9D%B4%ED%84%B0_%ED%95%A9%EC%B9%98%EA%B8%B0/06_%EB%8D%B0%EC%9D%B4%ED%84%B0_%ED%95%A9%EC%B9%98%EA%B8%B0_%EA%B5%90%EC%95%88.docx) | [💡 힌트](pandas/06_%EB%8D%B0%EC%9D%B4%ED%84%B0_%ED%95%A9%EC%B9%98%EA%B8%B0/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
 | 07 | [파일 입출력과 실전 분석](pandas/07_%ED%8C%8C%EC%9D%BC%EC%9E%85%EC%B6%9C%EB%A0%A5%EA%B3%BC_%EC%8B%A4%EC%A0%84%EB%B6%84%EC%84%9D/) | [📘](pandas/07_%ED%8C%8C%EC%9D%BC%EC%9E%85%EC%B6%9C%EB%A0%A5%EA%B3%BC_%EC%8B%A4%EC%A0%84%EB%B6%84%EC%84%9D/07_%ED%8C%8C%EC%9D%BC%EC%9E%85%EC%B6%9C%EB%A0%A5%EA%B3%BC_%EC%8B%A4%EC%A0%84%EB%B6%84%EC%84%9D_%EA%B5%90%EC%95%88.docx) | [💡 힌트](pandas/07_%ED%8C%8C%EC%9D%BC%EC%9E%85%EC%B6%9C%EB%A0%A5%EA%B3%BC_%EC%8B%A4%EC%A0%84%EB%B6%84%EC%84%9D/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
 | 08 | [외부 CSV 파일 불러와 처리하기](pandas/08_%EC%99%B8%EB%B6%80CSV_%EB%B6%88%EB%9F%AC%EC%99%80_%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0/) | [📘](pandas/08_%EC%99%B8%EB%B6%80CSV_%EB%B6%88%EB%9F%AC%EC%99%80_%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0/08_%EC%99%B8%EB%B6%80CSV_%EB%B6%88%EB%9F%AC%EC%99%80_%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0_%EA%B5%90%EC%95%88.docx) | [💡 힌트](pandas/08_%EC%99%B8%EB%B6%80CSV_%EB%B6%88%EB%9F%AC%EC%99%80_%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 09 | [분석용 전처리 — 중복 · 이상치 · 구간 · 원-핫 · 스케일링 · 상관](pandas/09_%EB%B6%84%EC%84%9D%EC%9A%A9_%EC%A0%84%EC%B2%98%EB%A6%AC/) | [📘](pandas/09_%EB%B6%84%EC%84%9D%EC%9A%A9_%EC%A0%84%EC%B2%98%EB%A6%AC/09_%EB%B6%84%EC%84%9D%EC%9A%A9_%EC%A0%84%EC%B2%98%EB%A6%AC_%EA%B5%90%EC%95%88.docx) | [💡 힌트](pandas/09_%EB%B6%84%EC%84%9D%EC%9A%A9_%EC%A0%84%EC%B2%98%EB%A6%AC/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 10 | [타이타닉 미니 EDA — 데이터 하나로 처음부터 끝까지](pandas/10_%ED%83%80%EC%9D%B4%ED%83%80%EB%8B%89_%EB%AF%B8%EB%8B%88EDA/) | [📘](pandas/10_%ED%83%80%EC%9D%B4%ED%83%80%EB%8B%89_%EB%AF%B8%EB%8B%88EDA/10_%ED%83%80%EC%9D%B4%ED%83%80%EB%8B%89_%EB%AF%B8%EB%8B%88EDA_%EA%B5%90%EC%95%88.docx) | [💡 힌트](pandas/10_%ED%83%80%EC%9D%B4%ED%83%80%EB%8B%89_%EB%AF%B8%EB%8B%88EDA/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
 
 ### 데이터 시각화 (matplotlib · seaborn)
 

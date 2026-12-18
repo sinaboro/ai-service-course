@@ -1,0 +1,12 @@
+# 문제 4. cafe_sales.csv 를 읽어 shape, 열 이름 목록, 열별 빈 값 개수를 출력하세요.
+
+from pathlib import Path  # 파일 · 폴더 경로를 다루는 도구
+import pandas as pd  # 판다스 (관례적으로 pd 라는 별명)
+
+# cafe_sales.csv 는 한 단계 위(예제 폴더)에 있어요 → 이 파일 위치 기준으로 경로 만들기
+HERE = Path(__file__).parent.parent
+
+df = pd.read_csv(HERE / "cafe_sales.csv")
+print(df.shape)
+print(df.columns.tolist())
+print(df.isna().sum())   # isna(): 빈 칸이면 True → 열마다 True 개수 더하기

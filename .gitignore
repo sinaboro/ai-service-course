@@ -29,3 +29,8 @@ ai_deep_learning/06_객체탐지와_레이블링/beach_010.*
 *.cache
 # 가상 환경
 .venv/
+# 연습문제를 실행하면 생기는 결과 파일
+**/연습문제_정답/결과_*.png
+**/연습문제_시작/결과_*.png
+**/연습문제_*/cafe_report.csv
+**/연습문제_*/titanic_ml.csv

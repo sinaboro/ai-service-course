@@ -4,6 +4,8 @@
 
 📕 **통합 교안 (PDF 한 권)**: [pandas_기초_통합교안.pdf](pandas_%EA%B8%B0%EC%B4%88_%ED%86%B5%ED%95%A9%EA%B5%90%EC%95%88.pdf) (97쪽) — 8개 장을 한 권으로 묶고, 실습 준비(설치 · 실행 폴더), 장마다 개념 그림, 용어 사전 · 문법 요약 · 오류 해결 모음 · 자주 묻는 질문을 더했어요.
 
+> 📌 2026-12 추가분(9 · 10장 · 장마다 연습문제 4 ~ 6)은 아직 통합 PDF 에 없어요. 장 폴더의 Word 교안과 `연습문제_힌트.md` 를 보세요.
+
 > 🧭 [저장소 처음으로](../README.md)
 
 ```bash
@@ -22,6 +24,8 @@ pip install pandas
 | 06 | 데이터 합치기 — concat · merge | [06_데이터_합치기](06_%EB%8D%B0%EC%9D%B4%ED%84%B0_%ED%95%A9%EC%B9%98%EA%B8%B0/) | [📘 교안](06_%EB%8D%B0%EC%9D%B4%ED%84%B0_%ED%95%A9%EC%B9%98%EA%B8%B0/06_%EB%8D%B0%EC%9D%B4%ED%84%B0_%ED%95%A9%EC%B9%98%EA%B8%B0_%EA%B5%90%EC%95%88.docx) | `concat` `merge` `how="inner" / "left" / "right" / "outer"` | [💡 힌트](06_%EB%8D%B0%EC%9D%B4%ED%84%B0_%ED%95%A9%EC%B9%98%EA%B8%B0/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
 | 07 | 파일 입출력과 실전 분석 | [07_파일입출력과_실전분석](07_%ED%8C%8C%EC%9D%BC%EC%9E%85%EC%B6%9C%EB%A0%A5%EA%B3%BC_%EC%8B%A4%EC%A0%84%EB%B6%84%EC%84%9D/) | [📘 교안](07_%ED%8C%8C%EC%9D%BC%EC%9E%85%EC%B6%9C%EB%A0%A5%EA%B3%BC_%EC%8B%A4%EC%A0%84%EB%B6%84%EC%84%9D/07_%ED%8C%8C%EC%9D%BC%EC%9E%85%EC%B6%9C%EB%A0%A5%EA%B3%BC_%EC%8B%A4%EC%A0%84%EB%B6%84%EC%84%9D_%EA%B5%90%EC%95%88.docx) | `read_csv` `to_csv` | [💡 힌트](07_%ED%8C%8C%EC%9D%BC%EC%9E%85%EC%B6%9C%EB%A0%A5%EA%B3%BC_%EC%8B%A4%EC%A0%84%EB%B6%84%EC%84%9D/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
 | 08 | 외부 CSV 파일 불러와 처리하기 | [08_외부CSV_불러와_처리하기](08_%EC%99%B8%EB%B6%80CSV_%EB%B6%88%EB%9F%AC%EC%99%80_%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0/) | [📘 교안](08_%EC%99%B8%EB%B6%80CSV_%EB%B6%88%EB%9F%AC%EC%99%80_%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0/08_%EC%99%B8%EB%B6%80CSV_%EB%B6%88%EB%9F%AC%EC%99%80_%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0_%EA%B5%90%EC%95%88.docx) | `pathlib` `encoding="cp949"` `sep` `comment` `skipfooter` | [💡 힌트](08_%EC%99%B8%EB%B6%80CSV_%EB%B6%88%EB%9F%AC%EC%99%80_%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 09 | 분석용 전처리 | [09_분석용_전처리](09_%EB%B6%84%EC%84%9D%EC%9A%A9_%EC%A0%84%EC%B2%98%EB%A6%AC/) | [📘 교안](09_%EB%B6%84%EC%84%9D%EC%9A%A9_%EC%A0%84%EC%B2%98%EB%A6%AC/09_%EB%B6%84%EC%84%9D%EC%9A%A9_%EC%A0%84%EC%B2%98%EB%A6%AC_%EA%B5%90%EC%95%88.docx) | `drop_duplicates` `to_numeric` `quantile` `clip` `cut` `qcut` `get_dummies` `corr` | [💡 힌트](09_%EB%B6%84%EC%84%9D%EC%9A%A9_%EC%A0%84%EC%B2%98%EB%A6%AC/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 10 | 타이타닉 미니 EDA | [10_타이타닉_미니EDA](10_%ED%83%80%EC%9D%B4%ED%83%80%EB%8B%89_%EB%AF%B8%EB%8B%88EDA/) | [📘 교안](10_%ED%83%80%EC%9D%B4%ED%83%80%EB%8B%89_%EB%AF%B8%EB%8B%88EDA/10_%ED%83%80%EC%9D%B4%ED%83%80%EB%8B%89_%EB%AF%B8%EB%8B%88EDA_%EA%B5%90%EC%95%88.docx) | `isna().mean()` `transform` `pivot_table` `cut` `.plot.bar()` `f-문자열` | [💡 힌트](10_%ED%83%80%EC%9D%B4%ED%83%80%EB%8B%89_%EB%AF%B8%EB%8B%88EDA/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
 
 ## 📂 각 장 폴더 구성
 
@@ -133,6 +137,31 @@ CSV 파일을 읽고, 정리하고, 분석하고, 결과를 저장합니다
 - 인터넷 주소(URL)의 CSV를 읽고, 결과를 엑셀에서 열리는 CSV로 저장할 수 있어요.
 
 예제: `data/students.csv`, `data/population.txt`, `data/survey_messy.csv`, `data/monthly/sales_2026-07.csv`, `data/monthly/sales_2026-08.csv`, `data/monthly/sales_2026-09.csv`, `data/products.csv`, `data/orders.csv`, `data/tips_backup.csv`, `ex00_make_data.py`, `ex01_read_basic.py`, `ex02_encoding.py`, `ex03_read_options.py`, `ex04_clean_messy.py`, `ex05_dates.py`, `ex06_multi_files.py`, `ex07_merge_files.py`, `ex08_big_file.py`, `ex09_read_url.py`, `ex10_project_report.py`
+
+### 09. 분석용 전처리 — 중복 · 이상치 · 구간 · 원-핫 · 스케일링 · 상관
+
+머신러닝 · AICE 시험에 꼭 나오는 데이터 손질 기술을 지저분한 회원 데이터로 연습합니다
+
+- `duplicated` · `drop_duplicates` 로 중복 행을 찾고 지울 수 있어요.
+- "12,000원" 같은 글자를 `pd.to_numeric(errors="coerce")` 로 숫자로 바꿀 수 있어요.
+- `quantile` 과 IQR 규칙으로 이상치를 찾고, 지우기와 `clip` 을 골라 쓸 수 있어요.
+- `cut` · `qcut` 으로 숫자를 구간 · 등급으로 나눌 수 있어요.
+- `get_dummies` 원-핫 인코딩과 최소-최대 스케일링 · 표준화로 머신러닝용 표를 만들 수 있어요.
+- `corr` 로 상관을 읽고, 이상치가 상관을 흔든다는 것을 설명할 수 있어요.
+
+예제: `data/members.csv`, `ex00_make_data.py`, `ex01_check.py`, `ex02_clean.py`, `ex03_outlier.py`, `ex04_cut_qcut.py`, `ex05_dummies_scale.py`, `ex06_corr.py`
+
+### 10. 타이타닉 미니 EDA — 데이터 하나로 처음부터 끝까지
+
+타이타닉 승객 891명 데이터로 살펴보기 → 정리 → 질문 → 그래프 → 결론의 EDA 5단계를 끝까지 해 봅니다
+
+- 빈 값 비율을 보고 열을 버릴지 · 채울지 정할 수 있어요.
+- `groupby(...).transform("median")` 으로 그룹별 값으로 빈 값을 채울 수 있어요.
+- `groupby` · `pivot_table` · `cut` 으로 "누가 살아남았나" 같은 질문에 숫자로 답할 수 있어요.
+- pandas `.plot.bar()` 로 막대그래프를 저장할 수 있어요.
+- 숫자와 비교를 넣은 한 줄 결론을 쓰고, 머신러닝용 숫자 표를 만들 수 있어요.
+
+예제: `data/titanic.csv`, `ex01_look.py`, `ex02_clean.py`, `ex03_questions.py`, `ex04_plots.py`, `ex05_report.py`
 
 ## ▶ 실행 방법
 

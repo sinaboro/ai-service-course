@@ -4,6 +4,8 @@
 
 📕 **통합 교안 (PDF 한 권)**: [NumPy_기초_통합교안.pdf](NumPy_%EA%B8%B0%EC%B4%88_%ED%86%B5%ED%95%A9%EA%B5%90%EC%95%88.pdf) (57쪽) — 6개 장을 한 권으로 묶고, 실습 준비(설치 · 실행 방법), 장마다 개념 그림, 용어 사전 · 함수 요약 · 오류 해결 모음 · 자주 묻는 질문을 더했어요.
 
+> 📌 2026-12 추가분(7장 · 장마다 연습문제 4 ~ 6)은 아직 통합 PDF 에 없어요. 장 폴더의 Word 교안과 `연습문제_힌트.md` 를 보세요.
+
 > 🧭 [저장소 처음으로](../README.md)
 
 ```bash
@@ -20,6 +22,7 @@ pip install numpy
 | 04 | 배열 형태 바꾸기 · 합치기 · 나누기 | [04_배열_형태_바꾸기](04_%EB%B0%B0%EC%97%B4_%ED%98%95%ED%83%9C_%EB%B0%94%EA%BE%B8%EA%B8%B0/) | [📘 교안](04_%EB%B0%B0%EC%97%B4_%ED%98%95%ED%83%9C_%EB%B0%94%EA%BE%B8%EA%B8%B0/04_%EB%B0%B0%EC%97%B4_%ED%98%95%ED%83%9C_%EB%B0%94%EA%BE%B8%EA%B8%B0_%EA%B5%90%EC%95%88.docx) | `reshape()` `-1` `flatten()` `ravel()` `.T` | [💡 힌트](04_%EB%B0%B0%EC%97%B4_%ED%98%95%ED%83%9C_%EB%B0%94%EA%BE%B8%EA%B8%B0/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
 | 05 | 통계와 집계 | [05_통계와_집계](05_%ED%86%B5%EA%B3%84%EC%99%80_%EC%A7%91%EA%B3%84/) | [📘 교안](05_%ED%86%B5%EA%B3%84%EC%99%80_%EC%A7%91%EA%B3%84/05_%ED%86%B5%EA%B3%84%EC%99%80_%EC%A7%91%EA%B3%84_%EA%B5%90%EC%95%88.docx) | `sum` `mean` `max` `axis=0` `axis=1` `argmax` `argmin` | [💡 힌트](05_%ED%86%B5%EA%B3%84%EC%99%80_%EC%A7%91%EA%B3%84/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
 | 06 | 난수와 실전 예제 | [06_난수와_실전예제](06_%EB%82%9C%EC%88%98%EC%99%80_%EC%8B%A4%EC%A0%84%EC%98%88%EC%A0%9C/) | [📘 교안](06_%EB%82%9C%EC%88%98%EC%99%80_%EC%8B%A4%EC%A0%84%EC%98%88%EC%A0%9C/06_%EB%82%9C%EC%88%98%EC%99%80_%EC%8B%A4%EC%A0%84%EC%98%88%EC%A0%9C_%EA%B5%90%EC%95%88.docx) | `np.random.default_rng(seed)` `integers` `random` `normal` | [💡 힌트](06_%EB%82%9C%EC%88%98%EC%99%80_%EC%8B%A4%EC%A0%84%EC%98%88%EC%A0%9C/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 07 | 이미지도 배열 | [07_이미지도_배열](07_%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%8F%84_%EB%B0%B0%EC%97%B4/) | [📘 교안](07_%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%8F%84_%EB%B0%B0%EC%97%B4/07_%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%8F%84_%EB%B0%B0%EC%97%B4_%EA%B5%90%EC%95%88.docx) | `Image.open` `uint8` `clip` `axis=2` `mask` `np.stack` | [💡 힌트](07_%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%8F%84_%EB%B0%B0%EC%97%B4/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
 
 ## 📂 각 장 폴더 구성
 
@@ -107,6 +110,19 @@ pip install numpy
 - `np.savetxt`, `np.loadtxt`로 배열을 파일에 저장하고 읽을 수 있어요.
 
 예제: `ex01_random.py`, `ex02_lotto_dice.py`, `ex03_score_analysis.py`, `ex04_save_load.py`
+
+### 07. 이미지도 배열 — 사진 자르기 · 뒤집기 · 밝기 · 흑백
+
+사진이 숫자 배열이라는 것을 알고, 배운 배열 연산으로 직접 사진을 바꿔 봅니다 (OpenCV · CNN 준비)
+
+- 흑백 사진은 2차원, 컬러 사진은 `(세로, 가로, 3)` 배열임을 설명할 수 있어요.
+- `np.array(Image.open(...))` 로 사진을 읽고 `Image.fromarray(...).save(...)` 로 저장할 수 있어요.
+- 슬라이싱으로 자르고 뒤집고, `hstack` · `vstack` 으로 사진을 붙일 수 있어요.
+- `uint8` 넘침을 알고 `np.clip` 으로 밝기를 바꿀 수 있어요.
+- `mean(axis=2)` 로 흑백을 만들고, 마스크로 원하는 색의 픽셀만 바꿀 수 있어요.
+- `np.stack` 으로 사진 여러 장을 `(장 수, 세로, 가로, 3)` 으로 묶을 수 있어요.
+
+예제: `ex01_pixel_art.py`, `ex02_color.py`, `ex03_make_scene.py`, `ex04_crop_flip.py`, `ex05_bright_gray.py`, `ex06_channel_mask.py`
 
 ## ▶ 실행 방법
 
