@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<!-- 문제 — 아래 TODO 자리를 고쳐 완성해 보세요 (바탕: 원래 예제) -->
+<!-- 5장 메모장 화면: 4장에서 배운 fetch 로 메모장 API(GET · POST · PUT · DELETE)를 불러요 -->
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>나의 메모장</title>
+  <style>
+    body { font-family: "Malgun Gothic", sans-serif; max-width: 520px; margin: 40px auto; padding: 0 16px; background: #fffaf0; }
+    form { display: flex; gap: 8px; margin-bottom: 8px; }   /* 입력 줄을 가로로 */
+    input { flex: 1; padding: 8px; font-size: 15px; }   /* 입력 칸이 남은 폭을 모두 */
+    button { padding: 6px 12px; font-size: 14px; }   /* 버튼 크기 */
+    ul { list-style: none; padding: 0; }        /* 글머리 점 없애기 */
+    li { display: flex; align-items: center; gap: 6px; background: white; padding: 10px; margin-bottom: 6px;
+         border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }   /* 옅은 그림자 */
+    li span { flex: 1; }                        /* 글이 남은 폭을 모두 */
+    #msg { color: #c00000; min-height: 20px; }   /* 오류 메시지 (빨강) */
+  </style>
+</head>
+<body>
+  <h1>나의 메모장</h1>                          <!-- 화면 제목 -->
+
+  <form id="memo-form">                         <!-- JS 가 submit 을 가로채요 -->
+    <input id="memo-text" placeholder="메모를 입력하세요">
+    <button type="submit">저장</button>         <!-- 누르면 form 의 submit 이벤트 -->
+  </form>
+  <p id="msg"></p>                              <!-- 오류 메시지 자리 -->
+  <!-- TODO 1 (여기를 고쳐요): 여기를 고치거나 코드를 더해요 -->
+  <p>메모 <b id="count">0</b>개</p>             <!-- b 안의 숫자를 JS 가 바꿔요 -->
+  <ul id="list"></ul>                           <!-- JS 가 목록을 그릴 곳 -->
+
+  <script>
+    // ① 목록 불러와서 화면에 그리기 — GET /memos
+    async function loadMemos() {
+      const res = await fetch("/memos");
+      const memos = await res.json();                 // [{id: 1, text: "..."}, ...]
+      document.getElementById("count").textContent = memos.length;   // 메모 개수 표시
+      const list = document.getElementById("list");   // 목록을 그릴 ul
+      list.innerHTML = "";                            // 비우고 처음부터 다시 그리기
+      for (const memo of memos) {                     // 메모 하나마다 li 한 줄 만들기
+        const li = document.createElement("li");   // 한 줄 만들기
+        li.innerHTML = `<span></span><button>고치기</button><button>지우기</button>`;
+        // TODO 2 (여기를 고쳐요): 문제 1: 메모 뒤에 글자 수 붙이기 — memo.text.length 는 글자 수
+        li.querySelector("span").textContent = memo.text;   // 글은 textContent 로 (안전)
+        const [editBtn, deleteBtn] = li.querySelectorAll("button");  // 버튼 두 개를 차례로 두 변수에 나눠 담기
+        editBtn.onclick = () => editMemo(memo);   // 고치기 연결
+        deleteBtn.onclick = () => deleteMemo(memo.id);   // 지우기 연결
+        list.appendChild(li);                   // 줄을 목록에 붙이기
+      }
+    }
+
+    // ② 메모 저장 — POST /memos (4장 3단계와 같은 방법)
+    document.getElementById("memo-form").onsubmit = async (event) => {
+      event.preventDefault();
+      const input = document.getElementById("memo-text");
+      const res = await fetch("/memos", {       // POST /memos
+        method: "POST",                         // 만들기 = POST
+        headers: { "Content-Type": "application/json" },   // 본문이 JSON 이라고 알리기
+        body: JSON.stringify({ text: input.value }),   // 입력한 글 → JSON
+      });
+      if (res.ok) {                             // 200번대 성공이면
+        input.value = "";                       // 입력 칸 비우기
+        document.getElementById("msg").textContent = "";   // 오류 메시지 지우기
+        loadMemos();                            // 목록 다시 그리기
+      } else {
+        document.getElementById("msg").textContent = "메모를 1 ~ 100글자로 써 주세요";   // 422
+      }
+    };
+
+    // ③ 메모 고치기 — PUT /memos/번호
+    async function editMemo(memo) {
+      const newText = prompt("메모를 고쳐 쓰세요", memo.text);   // 작은 입력 창 띄우기
+      if (!newText) return;                                    // 취소하면 아무것도 안 해요
+      await fetch("/memos/" + memo.id, {        // PUT /memos/번호
+        method: "PUT",                          // 고치기 = PUT
+        headers: { "Content-Type": "application/json" },   // 본문이 JSON 이라고 알리기
+        body: JSON.stringify({ text: newText }),   // 고친 글 → JSON
+      });
+      loadMemos();                              // 목록 다시 그리기
+    }
+
+    // ④ 메모 지우기 — DELETE /memos/번호
+    async function deleteMemo(id) {
+      await fetch("/memos/" + id, { method: "DELETE" });
+      loadMemos();
+    }
+
+    // TODO 3 (여기에 더해요): 문제 2: [모두 지우기] — 실수로 누르지 않게 confirm 으로 한 번 더 묻기
+    loadMemos();                                      // 페이지가 열리면 목록부터
+  </script>
+</body>
+</html>

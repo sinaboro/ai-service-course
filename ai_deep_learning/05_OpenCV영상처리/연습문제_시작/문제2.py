@@ -1,0 +1,14 @@
+# 문제 2. ex06_color_detect.py 를 바꿔 흰색 비닐봉지를 찾아 보세요. (힌트: 흰색은 HSV 에서 S 가 낮고 V 가 높아요. [0, 0, 220] ~ [179, 40, 255])
+
+from pathlib import Path  # 파일 · 폴더 경로를 다루는 도구
+import cv2  # OpenCV: 영상 처리 도구
+import numpy as np  # 넘파이 (관례적으로 np 라는 별명)
+from cvutil import imread                       # 한글 경로도 되는 읽기 함수
+img = imread(Path("samples/beach_01.png"))      # 해변 사진
+# TODO 1: BGR → HSV (색을 고르기 쉬워요)
+#         윤곽선마다 감싸는 상자(x, y, w, h)를 구하되, 면적 100 이상인 것만 (작은 점 같은 잡음 버리기)
+#         상자 하나씩 출력
+
+# ▶ 이렇게 나오면 성공
+#   흰 물체 수: 1
+#   상자 (x, y, w, h): (90, 90, 41, 39)

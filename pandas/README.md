@@ -12,16 +12,16 @@ pip install pandas
 
 ## 📚 목차
 
-| 장 | 주제 | 예제 폴더 | 교안 (Word) | 핵심 키워드 |
-|:---:|---|---|---|---|
-| 01 | pandas 시작과 Series | [01_시리즈](01_%EC%8B%9C%EB%A6%AC%EC%A6%88/) | [📘 교안](01_%EC%8B%9C%EB%A6%AC%EC%A6%88/01_%EC%8B%9C%EB%A6%AC%EC%A6%88_Series_%EA%B5%90%EC%95%88.docx) | `index` |
-| 02 | DataFrame 만들기와 살펴보기 | [02_데이터프레임_만들기](02_%EB%8D%B0%EC%9D%B4%ED%84%B0%ED%94%84%EB%A0%88%EC%9E%84_%EB%A7%8C%EB%93%A4%EA%B8%B0/) | [📘 교안](02_%EB%8D%B0%EC%9D%B4%ED%84%B0%ED%94%84%EB%A0%88%EC%9E%84_%EB%A7%8C%EB%93%A4%EA%B8%B0/02_%EB%8D%B0%EC%9D%B4%ED%84%B0%ED%94%84%EB%A0%88%EC%9E%84_%EB%A7%8C%EB%93%A4%EA%B8%B0%EC%99%80_%EC%82%B4%ED%8E%B4%EB%B3%B4%EA%B8%B0_%EA%B5%90%EC%95%88.docx) | `head` `tail` `shape` `columns` `index` `dtypes` |
-| 03 | 데이터 선택과 필터 | [03_데이터_선택과_필터](03_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%84%A0%ED%83%9D%EA%B3%BC_%ED%95%84%ED%84%B0/) | [📘 교안](03_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%84%A0%ED%83%9D%EA%B3%BC_%ED%95%84%ED%84%B0/03_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%84%A0%ED%83%9D%EA%B3%BC_%ED%95%84%ED%84%B0_%EA%B5%90%EC%95%88.docx) | `loc` `iloc` |
-| 04 | 데이터 수정 · 정렬 · 결측치 | [04_데이터_수정과_결측치](04_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%88%98%EC%A0%95%EA%B3%BC_%EA%B2%B0%EC%B8%A1%EC%B9%98/) | [📘 교안](04_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%88%98%EC%A0%95%EA%B3%BC_%EA%B2%B0%EC%B8%A1%EC%B9%98/04_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%88%98%EC%A0%95%EA%B3%BC_%EA%B2%B0%EC%B8%A1%EC%B9%98_%EA%B5%90%EC%95%88.docx) | `sort_values` `apply` `map` `np.where` |
-| 05 | 그룹과 집계 | [05_그룹과_집계](05_%EA%B7%B8%EB%A3%B9%EA%B3%BC_%EC%A7%91%EA%B3%84/) | [📘 교안](05_%EA%B7%B8%EB%A3%B9%EA%B3%BC_%EC%A7%91%EA%B3%84/05_%EA%B7%B8%EB%A3%B9%EA%B3%BC_%EC%A7%91%EA%B3%84_%EA%B5%90%EC%95%88.docx) | `groupby` `agg` |
-| 06 | 데이터 합치기 — concat · merge | [06_데이터_합치기](06_%EB%8D%B0%EC%9D%B4%ED%84%B0_%ED%95%A9%EC%B9%98%EA%B8%B0/) | [📘 교안](06_%EB%8D%B0%EC%9D%B4%ED%84%B0_%ED%95%A9%EC%B9%98%EA%B8%B0/06_%EB%8D%B0%EC%9D%B4%ED%84%B0_%ED%95%A9%EC%B9%98%EA%B8%B0_%EA%B5%90%EC%95%88.docx) | `concat` `merge` `how="inner" / "left" / "right" / "outer"` |
-| 07 | 파일 입출력과 실전 분석 | [07_파일입출력과_실전분석](07_%ED%8C%8C%EC%9D%BC%EC%9E%85%EC%B6%9C%EB%A0%A5%EA%B3%BC_%EC%8B%A4%EC%A0%84%EB%B6%84%EC%84%9D/) | [📘 교안](07_%ED%8C%8C%EC%9D%BC%EC%9E%85%EC%B6%9C%EB%A0%A5%EA%B3%BC_%EC%8B%A4%EC%A0%84%EB%B6%84%EC%84%9D/07_%ED%8C%8C%EC%9D%BC%EC%9E%85%EC%B6%9C%EB%A0%A5%EA%B3%BC_%EC%8B%A4%EC%A0%84%EB%B6%84%EC%84%9D_%EA%B5%90%EC%95%88.docx) | `read_csv` `to_csv` |
-| 08 | 외부 CSV 파일 불러와 처리하기 | [08_외부CSV_불러와_처리하기](08_%EC%99%B8%EB%B6%80CSV_%EB%B6%88%EB%9F%AC%EC%99%80_%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0/) | [📘 교안](08_%EC%99%B8%EB%B6%80CSV_%EB%B6%88%EB%9F%AC%EC%99%80_%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0/08_%EC%99%B8%EB%B6%80CSV_%EB%B6%88%EB%9F%AC%EC%99%80_%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0_%EA%B5%90%EC%95%88.docx) | `pathlib` `encoding="cp949"` `sep` `comment` `skipfooter` |
+| 장 | 주제 | 예제 폴더 | 교안 (Word) | 핵심 키워드 | 혼자 풀기 |
+|:---:|---|---|---|---|:---:|
+| 01 | pandas 시작과 Series | [01_시리즈](01_%EC%8B%9C%EB%A6%AC%EC%A6%88/) | [📘 교안](01_%EC%8B%9C%EB%A6%AC%EC%A6%88/01_%EC%8B%9C%EB%A6%AC%EC%A6%88_Series_%EA%B5%90%EC%95%88.docx) | `index` | [💡 힌트](01_%EC%8B%9C%EB%A6%AC%EC%A6%88/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 02 | DataFrame 만들기와 살펴보기 | [02_데이터프레임_만들기](02_%EB%8D%B0%EC%9D%B4%ED%84%B0%ED%94%84%EB%A0%88%EC%9E%84_%EB%A7%8C%EB%93%A4%EA%B8%B0/) | [📘 교안](02_%EB%8D%B0%EC%9D%B4%ED%84%B0%ED%94%84%EB%A0%88%EC%9E%84_%EB%A7%8C%EB%93%A4%EA%B8%B0/02_%EB%8D%B0%EC%9D%B4%ED%84%B0%ED%94%84%EB%A0%88%EC%9E%84_%EB%A7%8C%EB%93%A4%EA%B8%B0%EC%99%80_%EC%82%B4%ED%8E%B4%EB%B3%B4%EA%B8%B0_%EA%B5%90%EC%95%88.docx) | `head` `tail` `shape` `columns` `index` `dtypes` | [💡 힌트](02_%EB%8D%B0%EC%9D%B4%ED%84%B0%ED%94%84%EB%A0%88%EC%9E%84_%EB%A7%8C%EB%93%A4%EA%B8%B0/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 03 | 데이터 선택과 필터 | [03_데이터_선택과_필터](03_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%84%A0%ED%83%9D%EA%B3%BC_%ED%95%84%ED%84%B0/) | [📘 교안](03_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%84%A0%ED%83%9D%EA%B3%BC_%ED%95%84%ED%84%B0/03_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%84%A0%ED%83%9D%EA%B3%BC_%ED%95%84%ED%84%B0_%EA%B5%90%EC%95%88.docx) | `loc` `iloc` | [💡 힌트](03_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%84%A0%ED%83%9D%EA%B3%BC_%ED%95%84%ED%84%B0/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 04 | 데이터 수정 · 정렬 · 결측치 | [04_데이터_수정과_결측치](04_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%88%98%EC%A0%95%EA%B3%BC_%EA%B2%B0%EC%B8%A1%EC%B9%98/) | [📘 교안](04_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%88%98%EC%A0%95%EA%B3%BC_%EA%B2%B0%EC%B8%A1%EC%B9%98/04_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%88%98%EC%A0%95%EA%B3%BC_%EA%B2%B0%EC%B8%A1%EC%B9%98_%EA%B5%90%EC%95%88.docx) | `sort_values` `apply` `map` `np.where` | [💡 힌트](04_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%88%98%EC%A0%95%EA%B3%BC_%EA%B2%B0%EC%B8%A1%EC%B9%98/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 05 | 그룹과 집계 | [05_그룹과_집계](05_%EA%B7%B8%EB%A3%B9%EA%B3%BC_%EC%A7%91%EA%B3%84/) | [📘 교안](05_%EA%B7%B8%EB%A3%B9%EA%B3%BC_%EC%A7%91%EA%B3%84/05_%EA%B7%B8%EB%A3%B9%EA%B3%BC_%EC%A7%91%EA%B3%84_%EA%B5%90%EC%95%88.docx) | `groupby` `agg` | [💡 힌트](05_%EA%B7%B8%EB%A3%B9%EA%B3%BC_%EC%A7%91%EA%B3%84/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 06 | 데이터 합치기 — concat · merge | [06_데이터_합치기](06_%EB%8D%B0%EC%9D%B4%ED%84%B0_%ED%95%A9%EC%B9%98%EA%B8%B0/) | [📘 교안](06_%EB%8D%B0%EC%9D%B4%ED%84%B0_%ED%95%A9%EC%B9%98%EA%B8%B0/06_%EB%8D%B0%EC%9D%B4%ED%84%B0_%ED%95%A9%EC%B9%98%EA%B8%B0_%EA%B5%90%EC%95%88.docx) | `concat` `merge` `how="inner" / "left" / "right" / "outer"` | [💡 힌트](06_%EB%8D%B0%EC%9D%B4%ED%84%B0_%ED%95%A9%EC%B9%98%EA%B8%B0/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 07 | 파일 입출력과 실전 분석 | [07_파일입출력과_실전분석](07_%ED%8C%8C%EC%9D%BC%EC%9E%85%EC%B6%9C%EB%A0%A5%EA%B3%BC_%EC%8B%A4%EC%A0%84%EB%B6%84%EC%84%9D/) | [📘 교안](07_%ED%8C%8C%EC%9D%BC%EC%9E%85%EC%B6%9C%EB%A0%A5%EA%B3%BC_%EC%8B%A4%EC%A0%84%EB%B6%84%EC%84%9D/07_%ED%8C%8C%EC%9D%BC%EC%9E%85%EC%B6%9C%EB%A0%A5%EA%B3%BC_%EC%8B%A4%EC%A0%84%EB%B6%84%EC%84%9D_%EA%B5%90%EC%95%88.docx) | `read_csv` `to_csv` | [💡 힌트](07_%ED%8C%8C%EC%9D%BC%EC%9E%85%EC%B6%9C%EB%A0%A5%EA%B3%BC_%EC%8B%A4%EC%A0%84%EB%B6%84%EC%84%9D/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 08 | 외부 CSV 파일 불러와 처리하기 | [08_외부CSV_불러와_처리하기](08_%EC%99%B8%EB%B6%80CSV_%EB%B6%88%EB%9F%AC%EC%99%80_%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0/) | [📘 교안](08_%EC%99%B8%EB%B6%80CSV_%EB%B6%88%EB%9F%AC%EC%99%80_%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0/08_%EC%99%B8%EB%B6%80CSV_%EB%B6%88%EB%9F%AC%EC%99%80_%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0_%EA%B5%90%EC%95%88.docx) | `pathlib` `encoding="cp949"` `sep` `comment` `skipfooter` | [💡 힌트](08_%EC%99%B8%EB%B6%80CSV_%EB%B6%88%EB%9F%AC%EC%99%80_%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
 
 ## 📂 각 장 폴더 구성
 
@@ -30,7 +30,9 @@ pip install pandas
 ├── NN_..._교안.docx     ← 학생용 Word 교안 (개념 설명 + 예제 해설 + 연습문제)
 ├── ex01_....py         ← 예제 코드 (교안에서 한 줄씩 설명)
 ├── ex02_....py
-└── 연습문제_정답/
+├── 연습문제_힌트.md     ← 💡 혼자 풀 때 먼저 여기부터: 문제 · 힌트 2단계 · 성공 출력
+├── 연습문제_시작/       ← 빈칸(TODO) 시작 파일 — 여기에 직접 써요
+└── 연습문제_정답/       ← 다 푼 뒤 비교하는 정답
     ├── 문제1.py
     └── ...
 ```

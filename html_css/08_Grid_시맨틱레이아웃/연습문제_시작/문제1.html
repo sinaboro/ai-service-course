@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!-- 문제 1. 잡지 표지 구도 — grid-template-areas 로 칸에 이름을 붙여 배치해요 -->
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>매거진 구도</title>
+  <link rel="stylesheet" href="regions.css">  <!-- 영역마다 색 상자로 보여 주는 CSS (구도 확인용) -->
+  <style>
+    /* 먼저 종이에 그려 보세요:   [ 특집 | 작은 글 a ]
+                                 [ 특집 | 작은 글 b ]
+                                 [   광고 (한 줄 전체)   ]   → 2칸 × 3줄 */
+
+    /* TODO 1: main — display: grid, 왼쪽 2 : 오른쪽 1 의 열 두 개, 칸 사이 간격 */
+
+    /* TODO 2: main — grid-template-areas 에 위 그림을 이름(top · a · b · ad)으로 3줄 적기
+               (같은 이름을 두 번 쓰면 그 칸들이 하나로 합쳐져요) */
+
+    /* TODO 3: .top · .a · .b · .ad 에 grid-area 로 이름 붙이기 */
+  </style>
+</head>
+<body>
+  <header><h1>AI 매거진</h1></header>
+  <main>
+    <article class="top"><h2>이달의 특집: 객체 탐지</h2><p>YOLO 가 바꾼 세상</p></article>
+    <article class="a"><h2>labelImg 꿀팁</h2></article>
+    <article class="b"><h2>데이터 증강</h2></article>
+    <aside class="ad" aria-label="광고"><p>AI 카메라 할인</p></aside>
+  </main>
+</body>
+</html>

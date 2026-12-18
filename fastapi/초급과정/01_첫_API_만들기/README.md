@@ -11,4 +11,4 @@
 | `ex03_query.py` | `uvicorn ex03_query:app --reload` | 쿼리 매개변수: `/add?a=3&b=5`, `/greet?name=철수` |
 | `ex04_testclient.py` | `python ex04_testclient.py` | (선택, 한 번만) 코드로 요청 보내기 — `pip install httpx2` 필요 |
 
-연습문제 정답은 `연습문제_정답` 폴더에 있어요.
+연습문제는 [💡 연습문제_힌트.md](%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) 부터 보세요. 시작 파일은 `연습문제_시작`, 정답은 `연습문제_정답` 폴더에 있어요.

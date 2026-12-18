@@ -8,19 +8,19 @@
 
 ## 📚 목차
 
-| 장 | 주제 | 예제 폴더 | 교안 (Word) | 핵심 키워드 |
-|:---:|---|---|---|---|
-| 01 | 파이썬 시작하기 — 출력 · 변수 · 입력 | [01_시작하기](01_%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/) | [📘 교안](01_%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/01_%ED%8C%8C%EC%9D%B4%EC%8D%AC_%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0_%EA%B5%90%EC%95%88.docx) | `print()` `sep` `end` `#` |
-| 02 | 자료형과 연산자 | [02_자료형과_연산자](02_%EC%9E%90%EB%A3%8C%ED%98%95%EA%B3%BC_%EC%97%B0%EC%82%B0%EC%9E%90/) | [📘 교안](02_%EC%9E%90%EB%A3%8C%ED%98%95%EA%B3%BC_%EC%97%B0%EC%82%B0%EC%9E%90/02_%EC%9E%90%EB%A3%8C%ED%98%95%EA%B3%BC_%EC%97%B0%EC%82%B0%EC%9E%90_%EA%B5%90%EC%95%88.docx) | `int` `float` `str` `//` `%` `**` `and` `or` `not` |
-| 03 | 문자열 다루기 | [03_문자열](03_%EB%AC%B8%EC%9E%90%EC%97%B4/) | [📘 교안](03_%EB%AC%B8%EC%9E%90%EC%97%B4/03_%EB%AC%B8%EC%9E%90%EC%97%B4_%EA%B5%90%EC%95%88.docx) | `+` `*` `len()` `s[0]` `s[1:4]` `upper` `replace` `split` |
-| 04 | 조건문 — if · elif · else | [04_조건문](04_%EC%A1%B0%EA%B1%B4%EB%AC%B8/) | [📘 교안](04_%EC%A1%B0%EA%B1%B4%EB%AC%B8/04_%EC%A1%B0%EA%B1%B4%EB%AC%B8_%EA%B5%90%EC%95%88.docx) | `if` `if-else` `if-elif-else` `and` `or` |
-| 05 | 반복문 — for · while | [05_반복문](05_%EB%B0%98%EB%B3%B5%EB%AC%B8/) | [📘 교안](05_%EB%B0%98%EB%B3%B5%EB%AC%B8/05_%EB%B0%98%EB%B3%B5%EB%AC%B8_%EA%B5%90%EC%95%88.docx) | `for` `range()` `for` `while` |
-| 06 | 리스트와 튜플 | [06_리스트와_튜플](06_%EB%A6%AC%EC%8A%A4%ED%8A%B8%EC%99%80_%ED%8A%9C%ED%94%8C/) | [📘 교안](06_%EB%A6%AC%EC%8A%A4%ED%8A%B8%EC%99%80_%ED%8A%9C%ED%94%8C/06_%EB%A6%AC%EC%8A%A4%ED%8A%B8%EC%99%80_%ED%8A%9C%ED%94%8C_%EA%B5%90%EC%95%88.docx) | `append` `insert` `remove` `for` |
-| 07 | 딕셔너리와 집합 | [07_딕셔너리와_집합](07_%EB%94%95%EC%85%94%EB%84%88%EB%A6%AC%EC%99%80_%EC%A7%91%ED%95%A9/) | [📘 교안](07_%EB%94%95%EC%85%94%EB%84%88%EB%A6%AC%EC%99%80_%EC%A7%91%ED%95%A9/07_%EB%94%95%EC%85%94%EB%84%88%EB%A6%AC%EC%99%80_%EC%A7%91%ED%95%A9_%EA%B5%90%EC%95%88.docx) | `keys()` `values()` `items()` `get()` |
-| 08 | 함수 | [08_함수](08_%ED%95%A8%EC%88%98/) | [📘 교안](08_%ED%95%A8%EC%88%98/08_%ED%95%A8%EC%88%98_%EA%B5%90%EC%95%88.docx) | `def` `return` |
-| 09 | 클래스와 객체 | [09_클래스와_객체](09_%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80_%EA%B0%9D%EC%B2%B4/) | [📘 교안](09_%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80_%EA%B0%9D%EC%B2%B4/09_%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80_%EA%B0%9D%EC%B2%B4_%EA%B5%90%EC%95%88.docx) | `__init__` `self` |
-| 10 | 예외처리 · 파일 · 모듈 | [10_예외처리_파일_모듈](10_%EC%98%88%EC%99%B8%EC%B2%98%EB%A6%AC_%ED%8C%8C%EC%9D%BC_%EB%AA%A8%EB%93%88/) | [📘 교안](10_%EC%98%88%EC%99%B8%EC%B2%98%EB%A6%AC_%ED%8C%8C%EC%9D%BC_%EB%AA%A8%EB%93%88/10_%EC%98%88%EC%99%B8%EC%B2%98%EB%A6%AC_%ED%8C%8C%EC%9D%BC_%EB%AA%A8%EB%93%88_%EA%B5%90%EC%95%88.docx) | `try-except-else-finally` `with open()` |
-| 11 | 클래스와 타입 체크 | [11_클래스와_타입체크](11_%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80_%ED%83%80%EC%9E%85%EC%B2%B4%ED%81%AC/) | [📘 교안](11_%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80_%ED%83%80%EC%9E%85%EC%B2%B4%ED%81%AC/11_%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80_%ED%83%80%EC%9E%85%EC%B2%B4%ED%81%AC_%EA%B5%90%EC%95%88.docx) | `type()` `isinstance()` `isinstance()` `issubclass()` `name: str` `-> int` |
+| 장 | 주제 | 예제 폴더 | 교안 (Word) | 핵심 키워드 | 혼자 풀기 |
+|:---:|---|---|---|---|:---:|
+| 01 | 파이썬 시작하기 — 출력 · 변수 · 입력 | [01_시작하기](01_%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/) | [📘 교안](01_%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/01_%ED%8C%8C%EC%9D%B4%EC%8D%AC_%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0_%EA%B5%90%EC%95%88.docx) | `print()` `sep` `end` `#` | [💡 힌트](01_%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 02 | 자료형과 연산자 | [02_자료형과_연산자](02_%EC%9E%90%EB%A3%8C%ED%98%95%EA%B3%BC_%EC%97%B0%EC%82%B0%EC%9E%90/) | [📘 교안](02_%EC%9E%90%EB%A3%8C%ED%98%95%EA%B3%BC_%EC%97%B0%EC%82%B0%EC%9E%90/02_%EC%9E%90%EB%A3%8C%ED%98%95%EA%B3%BC_%EC%97%B0%EC%82%B0%EC%9E%90_%EA%B5%90%EC%95%88.docx) | `int` `float` `str` `//` `%` `**` `and` `or` `not` | [💡 힌트](02_%EC%9E%90%EB%A3%8C%ED%98%95%EA%B3%BC_%EC%97%B0%EC%82%B0%EC%9E%90/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 03 | 문자열 다루기 | [03_문자열](03_%EB%AC%B8%EC%9E%90%EC%97%B4/) | [📘 교안](03_%EB%AC%B8%EC%9E%90%EC%97%B4/03_%EB%AC%B8%EC%9E%90%EC%97%B4_%EA%B5%90%EC%95%88.docx) | `+` `*` `len()` `s[0]` `s[1:4]` `upper` `replace` `split` | [💡 힌트](03_%EB%AC%B8%EC%9E%90%EC%97%B4/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 04 | 조건문 — if · elif · else | [04_조건문](04_%EC%A1%B0%EA%B1%B4%EB%AC%B8/) | [📘 교안](04_%EC%A1%B0%EA%B1%B4%EB%AC%B8/04_%EC%A1%B0%EA%B1%B4%EB%AC%B8_%EA%B5%90%EC%95%88.docx) | `if` `if-else` `if-elif-else` `and` `or` | [💡 힌트](04_%EC%A1%B0%EA%B1%B4%EB%AC%B8/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 05 | 반복문 — for · while | [05_반복문](05_%EB%B0%98%EB%B3%B5%EB%AC%B8/) | [📘 교안](05_%EB%B0%98%EB%B3%B5%EB%AC%B8/05_%EB%B0%98%EB%B3%B5%EB%AC%B8_%EA%B5%90%EC%95%88.docx) | `for` `range()` `for` `while` | [💡 힌트](05_%EB%B0%98%EB%B3%B5%EB%AC%B8/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 06 | 리스트와 튜플 | [06_리스트와_튜플](06_%EB%A6%AC%EC%8A%A4%ED%8A%B8%EC%99%80_%ED%8A%9C%ED%94%8C/) | [📘 교안](06_%EB%A6%AC%EC%8A%A4%ED%8A%B8%EC%99%80_%ED%8A%9C%ED%94%8C/06_%EB%A6%AC%EC%8A%A4%ED%8A%B8%EC%99%80_%ED%8A%9C%ED%94%8C_%EA%B5%90%EC%95%88.docx) | `append` `insert` `remove` `for` | [💡 힌트](06_%EB%A6%AC%EC%8A%A4%ED%8A%B8%EC%99%80_%ED%8A%9C%ED%94%8C/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 07 | 딕셔너리와 집합 | [07_딕셔너리와_집합](07_%EB%94%95%EC%85%94%EB%84%88%EB%A6%AC%EC%99%80_%EC%A7%91%ED%95%A9/) | [📘 교안](07_%EB%94%95%EC%85%94%EB%84%88%EB%A6%AC%EC%99%80_%EC%A7%91%ED%95%A9/07_%EB%94%95%EC%85%94%EB%84%88%EB%A6%AC%EC%99%80_%EC%A7%91%ED%95%A9_%EA%B5%90%EC%95%88.docx) | `keys()` `values()` `items()` `get()` | [💡 힌트](07_%EB%94%95%EC%85%94%EB%84%88%EB%A6%AC%EC%99%80_%EC%A7%91%ED%95%A9/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 08 | 함수 | [08_함수](08_%ED%95%A8%EC%88%98/) | [📘 교안](08_%ED%95%A8%EC%88%98/08_%ED%95%A8%EC%88%98_%EA%B5%90%EC%95%88.docx) | `def` `return` | [💡 힌트](08_%ED%95%A8%EC%88%98/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 09 | 클래스와 객체 | [09_클래스와_객체](09_%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80_%EA%B0%9D%EC%B2%B4/) | [📘 교안](09_%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80_%EA%B0%9D%EC%B2%B4/09_%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80_%EA%B0%9D%EC%B2%B4_%EA%B5%90%EC%95%88.docx) | `__init__` `self` | [💡 힌트](09_%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80_%EA%B0%9D%EC%B2%B4/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 10 | 예외처리 · 파일 · 모듈 | [10_예외처리_파일_모듈](10_%EC%98%88%EC%99%B8%EC%B2%98%EB%A6%AC_%ED%8C%8C%EC%9D%BC_%EB%AA%A8%EB%93%88/) | [📘 교안](10_%EC%98%88%EC%99%B8%EC%B2%98%EB%A6%AC_%ED%8C%8C%EC%9D%BC_%EB%AA%A8%EB%93%88/10_%EC%98%88%EC%99%B8%EC%B2%98%EB%A6%AC_%ED%8C%8C%EC%9D%BC_%EB%AA%A8%EB%93%88_%EA%B5%90%EC%95%88.docx) | `try-except-else-finally` `with open()` | [💡 힌트](10_%EC%98%88%EC%99%B8%EC%B2%98%EB%A6%AC_%ED%8C%8C%EC%9D%BC_%EB%AA%A8%EB%93%88/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 11 | 클래스와 타입 체크 | [11_클래스와_타입체크](11_%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80_%ED%83%80%EC%9E%85%EC%B2%B4%ED%81%AC/) | [📘 교안](11_%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80_%ED%83%80%EC%9E%85%EC%B2%B4%ED%81%AC/11_%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80_%ED%83%80%EC%9E%85%EC%B2%B4%ED%81%AC_%EA%B5%90%EC%95%88.docx) | `type()` `isinstance()` `isinstance()` `issubclass()` `name: str` `-> int` | [💡 힌트](11_%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80_%ED%83%80%EC%9E%85%EC%B2%B4%ED%81%AC/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
 
 ## 📂 각 장 폴더 구성
 
@@ -29,7 +29,9 @@
 ├── NN_..._교안.docx     ← 학생용 Word 교안 (개념 설명 + 예제 해설 + 연습문제)
 ├── ex01_....py         ← 예제 코드 (교안에서 한 줄씩 설명)
 ├── ex02_....py
-└── 연습문제_정답/
+├── 연습문제_힌트.md     ← 💡 혼자 풀 때 먼저 여기부터: 문제 · 힌트 2단계 · 성공 출력
+├── 연습문제_시작/       ← 빈칸(TODO) 시작 파일 — 여기에 직접 써요
+└── 연습문제_정답/       ← 다 푼 뒤 비교하는 정답
     ├── 문제1.py
     └── ...
 ```

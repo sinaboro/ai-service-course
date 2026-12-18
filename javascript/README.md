@@ -8,18 +8,18 @@
 
 ## 📚 목차
 
-| 장 | 주제 | 예제 폴더 | 교안 (Word) | 핵심 키워드 |
-|:---:|---|---|---|---|
-| 01 | JavaScript 시작하기 | [01_JS_시작하기](01_JS_%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/) | [📘 교안](01_JS_%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/01_JS_%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0_%EA%B5%90%EC%95%88.docx) | `console.log` `let` `const` 템플릿 문자열 |
-| 02 | 비교와 조건문 | [02_조건문](02_%EC%A1%B0%EA%B1%B4%EB%AC%B8/) | [📘 교안](02_%EC%A1%B0%EA%B1%B4%EB%AC%B8/02_%EC%A1%B0%EA%B1%B4%EB%AC%B8_%EA%B5%90%EC%95%88.docx) | `===` `if` `&&` `||` |
-| 03 | 배열과 반복문 | [03_반복문과_배열](03_%EB%B0%98%EB%B3%B5%EB%AC%B8%EA%B3%BC_%EB%B0%B0%EC%97%B4/) | [📘 교안](03_%EB%B0%98%EB%B3%B5%EB%AC%B8%EA%B3%BC_%EB%B0%B0%EC%97%B4/03_%EB%B0%98%EB%B3%B5%EB%AC%B8%EA%B3%BC_%EB%B0%B0%EC%97%B4_%EA%B5%90%EC%95%88.docx) | `[]` `push` `for...of` |
-| 04 | 함수 | [04_함수](04_%ED%95%A8%EC%88%98/) | [📘 교안](04_%ED%95%A8%EC%88%98/04_%ED%95%A8%EC%88%98_%EA%B5%90%EC%95%88.docx) | `function` `=>` `map` `filter` |
-| 05 | 객체와 JSON | [05_객체와_JSON](05_%EA%B0%9D%EC%B2%B4%EC%99%80_JSON/) | [📘 교안](05_%EA%B0%9D%EC%B2%B4%EC%99%80_JSON/05_%EA%B0%9D%EC%B2%B4%EC%99%80_JSON_%EA%B5%90%EC%95%88.docx) | `{}` `JSON.stringify` `JSON.parse` |
-| 06 | DOM — JavaScript 로 화면 바꾸기 | [06_DOM_다루기](06_DOM_%EB%8B%A4%EB%A3%A8%EA%B8%B0/) | [📘 교안](06_DOM_%EB%8B%A4%EB%A3%A8%EA%B8%B0/06_DOM_%EB%8B%A4%EB%A3%A8%EA%B8%B0_%EA%B5%90%EC%95%88.docx) | `querySelector` `textContent` `classList` `createElement` |
-| 07 | 이벤트 — 사용자 행동에 반응하기 | [07_이벤트](07_%EC%9D%B4%EB%B2%A4%ED%8A%B8/) | [📘 교안](07_%EC%9D%B4%EB%B2%A4%ED%8A%B8/07_%EC%9D%B4%EB%B2%A4%ED%8A%B8_%EA%B5%90%EC%95%88.docx) | `addEventListener` `preventDefault` |
-| 08 | 비동기와 fetch | [08_비동기와_fetch](08_%EB%B9%84%EB%8F%99%EA%B8%B0%EC%99%80_fetch/) | [📘 교안](08_%EB%B9%84%EB%8F%99%EA%B8%B0%EC%99%80_fetch/08_%EB%B9%84%EB%8F%99%EA%B8%B0%EC%99%80_fetch_%EA%B5%90%EC%95%88.docx) | `async` `await` `fetch` `try/catch` |
-| 09 | FastAPI 서버와 통신하기 | [09_FastAPI와_통신](09_FastAPI%EC%99%80_%ED%86%B5%EC%8B%A0/) | [📘 교안](09_FastAPI%EC%99%80_%ED%86%B5%EC%8B%A0/09_FastAPI%EC%99%80_%ED%86%B5%EC%8B%A0_%EA%B5%90%EC%95%88.docx) | `GET` `POST` `DELETE` CORS |
-| 10 | 미니 프로젝트 — 할 일 앱 | [10_미니프로젝트_할일앱](10_%EB%AF%B8%EB%8B%88%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%ED%95%A0%EC%9D%BC%EC%95%B1/) | [📘 교안](10_%EB%AF%B8%EB%8B%88%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%ED%95%A0%EC%9D%BC%EC%95%B1/10_%EB%AF%B8%EB%8B%88%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%ED%95%A0%EC%9D%BC%EC%95%B1_%EA%B5%90%EC%95%88.docx) | `PATCH` CRUD 미니 프로젝트 |
+| 장 | 주제 | 예제 폴더 | 교안 (Word) | 핵심 키워드 | 혼자 풀기 |
+|:---:|---|---|---|---|:---:|
+| 01 | JavaScript 시작하기 | [01_JS_시작하기](01_JS_%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/) | [📘 교안](01_JS_%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/01_JS_%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0_%EA%B5%90%EC%95%88.docx) | `console.log` `let` `const` 템플릿 문자열 | [💡 힌트](01_JS_%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 02 | 비교와 조건문 | [02_조건문](02_%EC%A1%B0%EA%B1%B4%EB%AC%B8/) | [📘 교안](02_%EC%A1%B0%EA%B1%B4%EB%AC%B8/02_%EC%A1%B0%EA%B1%B4%EB%AC%B8_%EA%B5%90%EC%95%88.docx) | `===` `if` `&&` `||` | [💡 힌트](02_%EC%A1%B0%EA%B1%B4%EB%AC%B8/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 03 | 배열과 반복문 | [03_반복문과_배열](03_%EB%B0%98%EB%B3%B5%EB%AC%B8%EA%B3%BC_%EB%B0%B0%EC%97%B4/) | [📘 교안](03_%EB%B0%98%EB%B3%B5%EB%AC%B8%EA%B3%BC_%EB%B0%B0%EC%97%B4/03_%EB%B0%98%EB%B3%B5%EB%AC%B8%EA%B3%BC_%EB%B0%B0%EC%97%B4_%EA%B5%90%EC%95%88.docx) | `[]` `push` `for...of` | [💡 힌트](03_%EB%B0%98%EB%B3%B5%EB%AC%B8%EA%B3%BC_%EB%B0%B0%EC%97%B4/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 04 | 함수 | [04_함수](04_%ED%95%A8%EC%88%98/) | [📘 교안](04_%ED%95%A8%EC%88%98/04_%ED%95%A8%EC%88%98_%EA%B5%90%EC%95%88.docx) | `function` `=>` `map` `filter` | [💡 힌트](04_%ED%95%A8%EC%88%98/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 05 | 객체와 JSON | [05_객체와_JSON](05_%EA%B0%9D%EC%B2%B4%EC%99%80_JSON/) | [📘 교안](05_%EA%B0%9D%EC%B2%B4%EC%99%80_JSON/05_%EA%B0%9D%EC%B2%B4%EC%99%80_JSON_%EA%B5%90%EC%95%88.docx) | `{}` `JSON.stringify` `JSON.parse` | [💡 힌트](05_%EA%B0%9D%EC%B2%B4%EC%99%80_JSON/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 06 | DOM — JavaScript 로 화면 바꾸기 | [06_DOM_다루기](06_DOM_%EB%8B%A4%EB%A3%A8%EA%B8%B0/) | [📘 교안](06_DOM_%EB%8B%A4%EB%A3%A8%EA%B8%B0/06_DOM_%EB%8B%A4%EB%A3%A8%EA%B8%B0_%EA%B5%90%EC%95%88.docx) | `querySelector` `textContent` `classList` `createElement` | [💡 힌트](06_DOM_%EB%8B%A4%EB%A3%A8%EA%B8%B0/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 07 | 이벤트 — 사용자 행동에 반응하기 | [07_이벤트](07_%EC%9D%B4%EB%B2%A4%ED%8A%B8/) | [📘 교안](07_%EC%9D%B4%EB%B2%A4%ED%8A%B8/07_%EC%9D%B4%EB%B2%A4%ED%8A%B8_%EA%B5%90%EC%95%88.docx) | `addEventListener` `preventDefault` | [💡 힌트](07_%EC%9D%B4%EB%B2%A4%ED%8A%B8/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 08 | 비동기와 fetch | [08_비동기와_fetch](08_%EB%B9%84%EB%8F%99%EA%B8%B0%EC%99%80_fetch/) | [📘 교안](08_%EB%B9%84%EB%8F%99%EA%B8%B0%EC%99%80_fetch/08_%EB%B9%84%EB%8F%99%EA%B8%B0%EC%99%80_fetch_%EA%B5%90%EC%95%88.docx) | `async` `await` `fetch` `try/catch` | [💡 힌트](08_%EB%B9%84%EB%8F%99%EA%B8%B0%EC%99%80_fetch/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 09 | FastAPI 서버와 통신하기 | [09_FastAPI와_통신](09_FastAPI%EC%99%80_%ED%86%B5%EC%8B%A0/) | [📘 교안](09_FastAPI%EC%99%80_%ED%86%B5%EC%8B%A0/09_FastAPI%EC%99%80_%ED%86%B5%EC%8B%A0_%EA%B5%90%EC%95%88.docx) | `GET` `POST` `DELETE` CORS | [💡 힌트](09_FastAPI%EC%99%80_%ED%86%B5%EC%8B%A0/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
+| 10 | 미니 프로젝트 — 할 일 앱 | [10_미니프로젝트_할일앱](10_%EB%AF%B8%EB%8B%88%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%ED%95%A0%EC%9D%BC%EC%95%B1/) | [📘 교안](10_%EB%AF%B8%EB%8B%88%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%ED%95%A0%EC%9D%BC%EC%95%B1/10_%EB%AF%B8%EB%8B%88%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%ED%95%A0%EC%9D%BC%EC%95%B1_%EA%B5%90%EC%95%88.docx) | `PATCH` CRUD 미니 프로젝트 | [💡 힌트](10_%EB%AF%B8%EB%8B%88%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%ED%95%A0%EC%9D%BC%EC%95%B1/%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C_%ED%9E%8C%ED%8A%B8.md) |
 
 ## 📂 각 장 폴더 구성
 
@@ -29,7 +29,9 @@
 ├── ex01_....html       ← 예제 페이지 (Live Server 로 열기)
 ├── ex01_....js         ← 예제 JavaScript (HTML 과 짝)
 ├── images/             ← 브라우저로 찍은 화면 (6 ~ 10장)
-└── 연습문제_정답/
+├── 연습문제_힌트.md     ← 💡 혼자 풀 때 먼저 여기부터: 문제 · 힌트 2단계 · 성공 출력
+├── 연습문제_시작/       ← 빈칸(TODO) 시작 파일 — 여기에 직접 써요
+└── 연습문제_정답/       ← 다 푼 뒤 비교하는 정답
 09_FastAPI와_통신/ · 10_미니프로젝트_할일앱/
 ├── main.py · app.py    ← FastAPI 서버 (uvicorn 으로 실행)
 ├── check_api.py        ← 서버 API 점검 (python check_api.py)

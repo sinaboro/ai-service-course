@@ -1,0 +1,14 @@
+# 문제 1. samples/beach_02.png 를 읽어 왼쪽 위 1/4 만 잘라 2배로 키우고 images/q1_zoom.png 로 저장한 뒤 모양을 출력하세요.
+
+from pathlib import Path  # 파일 · 폴더 경로를 다루는 도구
+import cv2  # OpenCV: 영상 처리 도구
+from cvutil import imread, imwrite
+img = imread(Path("samples/beach_02.png"))      # 한글 경로도 되는 읽기 함수
+# TODO 1: 높이, 너비
+#         위 절반 · 왼쪽 절반 = 1/4
+#         resize 는 (너비, 높이) 순서
+#         한글 경로도 되는 저장 함수
+#         (높이, 너비, 채널)
+
+# ▶ 이렇게 나오면 성공
+#   잘라 낸 모양: (240, 240, 3) → 키운 모양: (480, 480, 3)
