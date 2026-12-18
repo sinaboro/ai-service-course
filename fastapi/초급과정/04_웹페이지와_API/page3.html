@@ -6,29 +6,29 @@
   <title>3단계 - POST 보내기</title>
   <style>
     body { font-family: "Malgun Gothic", sans-serif; max-width: 520px; margin: 40px auto; padding: 0 16px; }
-    form { display: flex; gap: 8px; margin-bottom: 14px; }
-    input { padding: 8px; font-size: 15px; }
-    input[type=number] { width: 90px; }
-    button { padding: 8px 14px; font-size: 15px; }
-    #result { padding: 12px; border-radius: 6px; min-height: 22px; }
-    .ok { background: #e2f0d9; color: #385723; }
-    .error { background: #fce4d6; color: #843c0c; }
+    form { display: flex; gap: 8px; margin-bottom: 14px; }   /* 입력 줄을 가로로 */
+    input { padding: 8px; font-size: 15px; }    /* 입력 칸 */
+    input[type=number] { width: 90px; }         /* 점수 칸은 좁게 */
+    button { padding: 8px 14px; font-size: 15px; }   /* 버튼 크기 */
+    #result { padding: 12px; border-radius: 6px; min-height: 22px; }   /* 결과 상자 */
+    .ok { background: #e2f0d9; color: #385723; }   /* 성공 = 초록 */
+    .error { background: #fce4d6; color: #843c0c; }   /* 오류 = 빨강 */
     pre { background: #1e1e1e; color: #e6e6e6; padding: 10px; border-radius: 6px; font-size: 13px; }
   </style>
 </head>
 <body>
-  <h1>3단계 · 학점 계산기 (POST)</h1>
+  <h1>3단계 · 학점 계산기 (POST)</h1>           <!-- 화면 제목 -->
 
   <!-- form: 입력 칸들을 묶는 태그. [학점 계산] 버튼(type=submit)을 누르면 submit 이벤트가 일어나요 -->
   <form id="grade-form">
     <input id="name" placeholder="이름" value="영희">
     <input id="score" type="number" placeholder="점수" value="87">
-    <button type="submit">학점 계산</button>
+    <button type="submit">학점 계산</button>    <!-- 누르면 submit 이벤트 -->
   </form>
 
-  <div id="result"></div>
-  <p>서버에 실제로 보낸 JSON 본문:</p>
-  <pre id="sent">(아직 보내지 않았어요)</pre>
+  <div id="result"></div>                       <!-- 결과가 나올 자리 -->
+  <p>서버에 실제로 보낸 JSON 본문:</p>          <!-- 안내 글 -->
+  <pre id="sent">(아직 보내지 않았어요)</pre>   <!-- pre: 줄바꿈 · 띄어쓰기 그대로 -->
 
   <script>
     document.getElementById("grade-form").onsubmit = async (event) => {
@@ -47,9 +47,9 @@
       const res = await fetch("/api/grade", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(body),
+        body: JSON.stringify(body),             // 객체 → JSON 글자
       });
-      const data = await res.json();
+      const data = await res.json();            // 응답 JSON → 객체
 
       // ③ 상태 코드에 따라 다르게 보여 주기 — res.ok 는 200번대 성공이면 true
       const box = document.getElementById("result");

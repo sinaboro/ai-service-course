@@ -11,7 +11,7 @@
   <script src="js/app.js" defer></script>  <!-- defer: HTML 을 다 읽은 뒤에 JS 실행 -->
 </head>
 <body>
-  <header class="site-header">
+  <header class="site-header">                  // 사이트 머리글
     <h1>✔ 할 일 앱</h1>
     <p>JavaScript + FastAPI 미니 프로젝트</p>
   </header>
@@ -19,9 +19,9 @@
   <main>
     <section aria-labelledby="add-title">
       <h2 id="add-title">할 일 추가</h2>
-      <form id="todo-form">
+      <form id="todo-form">                     // JS 가 submit 을 가로채요
         <input id="todo-input" placeholder="할 일을 입력하세요 (50자 이내)" aria-label="할 일" maxlength="50">
-        <button type="submit">추가</button>
+        <button type="submit">추가</button>     // 누르면 submit 이벤트
       </form>
     </section>
 
@@ -34,7 +34,7 @@
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer">                  // 사이트 바닥글
     <p>서버: FastAPI (app.py) · 화면: HTML · CSS · JavaScript</p>
   </footer>
 </body>

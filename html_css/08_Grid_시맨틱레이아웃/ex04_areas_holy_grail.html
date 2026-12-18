@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="regions.css">  <!-- 화면 꾸미기(CSS) 파일 연결 -->
   <style>
     body {
-      display: grid;
+      display: grid;                            /* body 를 격자로 */
       /* 열 너비 3개: 메뉴 180px | 본문 남는 만큼 | 사이드바 200px */
       grid-template-columns: 180px 1fr 200px;
       /* 행 높이 3개: 머리글 내용만큼 | 가운데 남는 만큼 | 바닥글 내용만큼 */
@@ -18,17 +18,17 @@
       grid-template-areas:
         "header header header"
         "nav    main   aside"
-        "footer footer footer";
+        "footer footer footer";                 /* 맨 아래 줄은 footer 가 세 칸 모두 */
       /* 줄 사이 · 칸 사이 간격 */
       gap: 8px;
       min-height: 420px;
     }
     header { grid-area: header; }   /* ⭐ 시맨틱 태그 ↔ 영역 이름 연결 */
-    nav    { grid-area: nav; }
-    main   { grid-area: main; }
-    aside  { grid-area: aside; }
-    footer { grid-area: footer; }
-    nav ul { flex-direction: column; gap: 6px; }
+    nav    { grid-area: nav; }                  /* 이름 nav 칸에 놓기 */
+    main   { grid-area: main; }                 /* 이름 main 칸에 놓기 */
+    aside  { grid-area: aside; }                /* 이름 aside 칸에 놓기 */
+    footer { grid-area: footer; }               /* 이름 footer 칸에 놓기 */
+    nav ul { flex-direction: column; gap: 6px; }   /* 메뉴를 세로로 */
   </style>
 </head>
 <body>

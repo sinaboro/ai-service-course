@@ -7,31 +7,31 @@
   <style>
     body { font-family: "Malgun Gothic", sans-serif; max-width: 600px; margin: 30px auto; padding: 0 16px; }
     section { background: #f5f7fb; border-radius: 8px; padding: 12px 16px; margin-bottom: 14px; }
-    h2 { font-size: 17px; margin: 4px 0 10px; }
+    h2 { font-size: 17px; margin: 4px 0 10px; }   /* 상자 제목 */
     button { padding: 6px 12px; font-size: 14px; margin: 2px 4px 2px 0; }
-    input { padding: 6px; font-size: 14px; width: 120px; }
+    input { padding: 6px; font-size: 14px; width: 120px; }   /* 입력 칸 크기 */
     .result { margin-top: 8px; min-height: 22px; color: #1f4e79; font-weight: bold; }
     #log { background: #1e1e1e; color: #e6e6e6; font-family: Consolas, monospace; font-size: 13px;
            padding: 8px 10px; min-height: 90px; white-space: pre-line; border-radius: 6px; }
-    #counter { font-size: 20px; font-weight: bold; color: #c55a11; }
+    #counter { font-size: 20px; font-weight: bold; color: #c55a11; }   /* 클릭 수 (큰 주황) */
   </style>
 </head>
 <body>
-  <h1>2단계 · 버튼으로 API 부르기</h1>
+  <h1>2단계 · 버튼으로 API 부르기</h1>          <!-- 화면 제목 -->
 
   <!-- ① 가장 단순한 fetch: 버튼 → GET /api/time → 화면에 표시 -->
   <section>
     <h2>① 지금 시각 가져오기 (GET)</h2>
     <button id="time-btn">시각 가져오기</button>
-    <div class="result" id="time-result"></div>
+    <div class="result" id="time-result"></div>   <!-- 결과가 나올 자리 -->
   </section>
 
   <!-- ② 입력값을 쿼리로 실어 보내기: GET /api/hello?name=... -->
   <section>
     <h2>② 이름 보내기 (쿼리)</h2>
     <input id="name" value="철수">
-    <button id="hello-btn">인사 받기</button>
-    <div class="result" id="hello-result"></div>
+    <button id="hello-btn">인사 받기</button>   <!-- 누르면 ② 실행 -->
+    <div class="result" id="hello-result"></div>   <!-- 결과가 나올 자리 -->
   </section>
 
   <!-- ③ 동기 vs 비동기: 기다리는 동안 화면이 멈추는지 직접 확인 -->
@@ -41,11 +41,11 @@
       먼저 <b>[느린 요청]</b> 을 누르고, 응답이 올 때까지 <b>[클릭 +1]</b> 을 계속 눌러 보세요. 숫자가 올라가요(비동기).<br>
       다음에 <b>[화면 멈추기]</b> 를 누르고 [클릭 +1] 을 눌러 보세요. 2초 동안 아무 반응이 없어요(동기).
     </p>
-    <button id="slow-btn">느린 요청 (2초, 비동기)</button>
-    <button id="block-btn">화면 멈추기 (2초, 동기)</button>
-    <button id="count-btn">클릭 +1</button>
-    클릭 수: <span id="counter">0</span>
-    <div id="log"></div>
+    <button id="slow-btn">느린 요청 (2초, 비동기)</button>   <!-- ③-1 실행 -->
+    <button id="block-btn">화면 멈추기 (2초, 동기)</button>   <!-- ③-2 실행 -->
+    <button id="count-btn">클릭 +1</button>     <!-- 화면이 살아 있는지 확인 -->
+    클릭 수: <span id="counter">0</span>        <!-- 클릭 수 숫자 자리 -->
+    <div id="log"></div>                        <!-- 로그 창 -->
   </section>
 
   <script>
@@ -79,8 +79,8 @@
     document.getElementById("slow-btn").onclick = async () => {
       log("1) 느린 요청을 보냈어요 (기다리는 동안 [클릭 +1] 을 눌러 보세요)");
       const res = await fetch("/api/slow?seconds=2");  // 여기서 이 함수만 기다리고, 화면은 계속 움직여요
-      const data = await res.json();
-      log(`3) 응답 도착: ${data.message}`);
+      const data = await res.json();            // 응답 JSON → 객체
+      log(`3) 응답 도착: ${data.message}`);     // 맨 나중에 찍혀요
     };
 
     // ── ③-2 동기: 자바스크립트가 2초 동안 계산만 하며 붙잡고 있으면 화면 전체가 멈춰요 ──
@@ -88,15 +88,15 @@
       log("화면을 2초 동안 멈춰요 (이 동안 버튼이 반응하지 않아요)");
       const end = Date.now() + 2000;
       while (Date.now() < end) { }                     // 아무 일도 안 하면서 2초를 꽉 붙잡기
-      log("멈춤이 풀렸어요 — 그동안 누른 클릭은 이제야 처리돼요");
+      log("멈춤이 풀렸어요 — 그동안 누른 클릭은 이제야 처리돼요");   // 이제야 실행돼요
     };
 
     // ── 클릭 수 세기: 화면이 살아 있는지 확인하는 용도 ──
     let count = 0;
     document.getElementById("count-btn").onclick = () => {
       count += 1;
-      document.getElementById("counter").textContent = count;
-      log(`2) 클릭 +1 → ${count}`);
+      document.getElementById("counter").textContent = count;   // 화면 숫자 바꾸기
+      log(`2) 클릭 +1 → ${count}`);             // 로그에도 남기기
     };
   </script>
 </body>

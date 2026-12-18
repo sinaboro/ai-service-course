@@ -14,12 +14,12 @@ document.querySelector("#plus").addEventListener("click", () => {
   render();
 });
 
-document.querySelector("#minus").addEventListener("click", () => {
-  count--;
-  render();
+document.querySelector("#minus").addEventListener("click", () => {   // [-1] 을 누르면
+  count--;                                      // 1 줄이기
+  render();                                     // 화면 다시 그리기
 });
 
-document.querySelector("#reset").addEventListener("click", () => {
-  count = 0;
-  render();
+document.querySelector("#reset").addEventListener("click", () => {   // [처음으로] 를 누르면
+  count = 0;                                    // 0 으로 되돌리기
+  render();                                     // 화면 다시 그리기
 });

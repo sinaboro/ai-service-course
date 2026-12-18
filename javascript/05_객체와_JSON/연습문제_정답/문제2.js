@@ -3,7 +3,7 @@ const text = '[{"name": "민지", "score": 90}, {"name": "준호", "score": 75},
 
 const students = JSON.parse(text);        // 글자 → 객체 배열
 let sum = 0;
-for (const s of students) {
-  sum += s.score;
+for (const s of students) {                     // 학생 객체 하나씩
+  sum += s.score;                               // 점수 더하기
 }
-console.log(`평균: ${(sum / students.length).toFixed(1)}점`);
+console.log(`평균: ${(sum / students.length).toFixed(1)}점`);   // 평균, 소수 첫째 자리까지

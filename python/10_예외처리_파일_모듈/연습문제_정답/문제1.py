@@ -4,7 +4,7 @@ data = ["10", "abc", "30", "4.5", "20"]
 total = 0
 for d in data:
     try:
-        total += int(d)
-    except ValueError:
-        print("건너뜀:", d)
-print("합계:", total)
+        total += int(d)                         # "abc" · "4.5" 는 여기서 오류
+    except ValueError:                          # int() 로 못 바꾸면 이리로
+        print("건너뜀:", d)                     # 건너뛰고 다음 값으로
+print("합계:", total)                           # 반복이 끝난 뒤 합계

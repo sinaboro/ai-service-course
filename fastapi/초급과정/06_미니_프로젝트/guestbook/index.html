@@ -8,46 +8,46 @@
   <title>우리 반 방명록</title>
   <style>
     body { font-family: "Malgun Gothic", sans-serif; max-width: 520px; margin: 30px auto; padding: 0 16px; background: #f3f6fb; }
-    h1 { text-align: center; }
+    h1 { text-align: center; }                  /* 제목 가운데 */
     form { background: white; padding: 14px; border-radius: 10px; display: grid; gap: 8px; }
     input, textarea { padding: 8px; font-size: 15px; font-family: inherit; }
     button { padding: 8px; font-size: 15px; background: #2e75b6; color: white; border: none; border-radius: 6px; }
     .post { background: white; padding: 12px 14px; border-radius: 10px; margin-top: 10px; }
-    .post b { color: #1f4e79; }
-    .post small { color: #888; margin-left: 6px; }
-    .post p { margin: 6px 0 0; white-space: pre-line; }
+    .post b { color: #1f4e79; }                 /* 이름 (남색) */
+    .post small { color: #888; margin-left: 6px; }   /* 시각 (회색) */
+    .post p { margin: 6px 0 0; white-space: pre-line; }   /* 남길 말 (줄바꿈 그대로) */
     .post .del { float: right; background: none; color: #bbb; padding: 0; font-size: 13px; }
-    #msg { color: #c00000; min-height: 18px; margin: 0; }
+    #msg { color: #c00000; min-height: 18px; margin: 0; }   /* 오류 메시지 (빨강) */
   </style>
 </head>
 <body>
-  <h1>우리 반 방명록</h1>
+  <h1>우리 반 방명록</h1>                       <!-- 화면 제목 -->
 
-  <form id="post-form">
-    <input id="name" placeholder="이름 (10자까지)">
+  <form id="post-form">                         <!-- JS 가 submit 을 가로채요 -->
+    <input id="name" placeholder="이름 (10자까지)">   <!-- 이름 칸 -->
     <textarea id="message" rows="3" placeholder="남길 말 (100자까지)"></textarea>
-    <button type="submit">남기기</button>
-    <p id="msg"></p>
+    <button type="submit">남기기</button>       <!-- 누르면 submit 이벤트 -->
+    <p id="msg"></p>                            <!-- 오류 메시지 자리 -->
   </form>
 
-  <div id="posts"></div>
+  <div id="posts"></div>                        <!-- 글 목록이 그려질 곳 -->
 
   <script>
     // 글 목록 그리기 — GET /api/posts
     async function loadPosts() {
       const res = await fetch("/api/posts");
       const posts = await res.json();
-      const box = document.getElementById("posts");
-      box.innerHTML = "";
-      for (const p of posts) {
-        const div = document.createElement("div");
-        div.className = "post";
+      const box = document.getElementById("posts");   // 글을 그릴 상자
+      box.innerHTML = "";                       // 비우고 다시 그리기
+      for (const p of posts) {                  // 글 하나씩
+        const div = document.createElement("div");   // 글 카드 하나
+        div.className = "post";                 // .post 모양
         div.innerHTML = `<button class="del">삭제</button><b></b><small></small><p></p>`;
         div.querySelector("b").textContent = p.name;          // textContent: 글자를 그대로 넣기 (안전)
-        div.querySelector("small").textContent = p.time;
-        div.querySelector("p").textContent = p.message;
-        div.querySelector(".del").onclick = () => deletePost(p.id);
-        box.appendChild(div);
+        div.querySelector("small").textContent = p.time;   // 남긴 시각
+        div.querySelector("p").textContent = p.message;   // 남길 말
+        div.querySelector(".del").onclick = () => deletePost(p.id);   // 삭제 연결
+        box.appendChild(div);                   // 카드를 목록에 붙이기
       }
     }
 
@@ -55,17 +55,17 @@
     document.getElementById("post-form").onsubmit = async (event) => {
       event.preventDefault();
       const res = await fetch("/api/posts", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name: document.getElementById("name").value,
-          message: document.getElementById("message").value,
+        method: "POST",                         // 만들기 = POST
+        headers: { "Content-Type": "application/json" },   // 본문이 JSON 이라고 알리기
+        body: JSON.stringify({                  // 객체 → JSON 글자
+          name: document.getElementById("name").value,   // 이름 칸 값
+          message: document.getElementById("message").value,   // 남길 말 칸 값
         }),
       });
-      if (res.ok) {
-        document.getElementById("message").value = "";
-        document.getElementById("msg").textContent = "";
-        loadPosts();
+      if (res.ok) {                             // 200번대 성공이면
+        document.getElementById("message").value = "";   // 남길 말 칸 비우기
+        document.getElementById("msg").textContent = "";   // 오류 메시지 지우기
+        loadPosts();                            // 목록 다시 그리기
       } else {
         document.getElementById("msg").textContent = "이름(1~10자)과 남길 말(1~100자)을 확인해 주세요";
       }
@@ -75,10 +75,10 @@
     async function deletePost(id) {
       if (!confirm("이 글을 지울까요?")) return;
       await fetch("/api/posts/" + id, { method: "DELETE" });
-      loadPosts();
+      loadPosts();                              // 목록 다시 그리기
     }
 
-    loadPosts();
+    loadPosts();                                // 페이지가 열리면 목록부터
   </script>
 </body>
 </html>

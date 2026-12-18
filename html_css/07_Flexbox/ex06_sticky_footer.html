@@ -11,15 +11,15 @@
     body {
       margin: 0;
       min-height: 100vh;          /* 최소 화면 높이만큼 */
-      display: flex;
+      display: flex;                            /* 위 → 아래로 쌓기 (아래 줄) */
       flex-direction: column;     /* header · main · footer 를 세로로 */
-      font-family: "Malgun Gothic", sans-serif;
+      font-family: "Malgun Gothic", sans-serif;   /* 글꼴 */
     }
-    header { background: #1f4e79; color: #fff; padding: 8px 20px; }
-    header h1 { margin: 0; font-size: 20px; }
+    header { background: #1f4e79; color: #fff; padding: 8px 20px; }   /* 머리글 (남색) */
+    header h1 { margin: 0; font-size: 20px; }   /* 제목 여백 없애기 */
     main { flex: 1; padding: 16px 20px; }   /* ⭐ main 이 남는 높이를 다 차지 */
-    footer { background: #ececec; text-align: center; padding: 8px; }
-    footer p { margin: 0; }
+    footer { background: #ececec; text-align: center; padding: 8px; }   /* 바닥글 (회색) */
+    footer p { margin: 0; }                     /* 문단 여백 없애기 */
   </style>
 </head>
 <body>

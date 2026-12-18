@@ -5,65 +5,65 @@ let todos = [
   { id: 1, title: "JS 7장 읽기", done: false },
   { id: 2, title: "연습문제 풀기", done: false },
 ];
-let nextId = 3;
+let nextId = 3;                                 // 다음 할 일 번호
 
-const form = document.querySelector("#todo-form");
-const input = document.querySelector("#todo-input");
-const list = document.querySelector("#todo-list");
-const left = document.querySelector("#left");
+const form = document.querySelector("#todo-form");   // 폼
+const input = document.querySelector("#todo-input");   // 입력 칸
+const list = document.querySelector("#todo-list");   // 목록 ul
+const left = document.querySelector("#left");   // 남은 개수 자리
 
 // ① 데이터를 보고 화면 전체를 다시 그리는 함수
 function render() {
   list.textContent = "";                     // 목록 비우기
   for (const todo of todos) {
-    const li = document.createElement("li");
+    const li = document.createElement("li");    // 할 일 한 줄
 
-    const check = document.createElement("input");
-    check.type = "checkbox";
-    check.checked = todo.done;
+    const check = document.createElement("input");   // 체크 상자 만들기
+    check.type = "checkbox";                    // input 종류 = checkbox
+    check.checked = todo.done;                  // 끝난 일이면 체크된 채로
     check.addEventListener("change", () => toggle(todo.id));   // 완료 표시
 
-    const span = document.createElement("span");
-    span.textContent = todo.title;
-    if (todo.done) span.className = "done";
+    const span = document.createElement("span");   // 제목 글
+    span.textContent = todo.title;              // 제목 넣기
+    if (todo.done) span.className = "done";     // 끝난 일은 가운데 줄
 
-    const del = document.createElement("button");
-    del.textContent = "삭제";
-    del.className = "ghost";
+    const del = document.createElement("button");   // 삭제 버튼
+    del.textContent = "삭제";                   // 버튼 글자
+    del.className = "ghost";                    // 흰 바탕 버튼 모양
     del.addEventListener("click", () => remove(todo.id));     // 삭제
 
-    li.append(check, span, del);
-    list.append(li);
+    li.append(check, span, del);                // 세 개를 한 줄에
+    list.append(li);                            // 줄을 목록에 붙이기
   }
   const count = todos.filter((t) => !t.done).length;  // 아직 안 끝난(!t.done) 것만 세기
-  left.textContent = `남은 할 일: ${count}개`;
+  left.textContent = `남은 할 일: ${count}개`;   // 남은 개수 표시
 }
 
 // ② 데이터를 바꾸는 함수들 — 바꾼 뒤에는 항상 render()
 function add(title) {
   todos.push({ id: nextId, title: title, done: false });
   nextId++;
-  render();
+  render();                                     // 다시 그리기
 }
 
-function toggle(id) {
+function toggle(id) {                           // 완료 바꾸기
   const todo = todos.find((t) => t.id === id);  // id 가 같은 할 일 하나 찾기
   todo.done = !todo.done;                    // 참 ↔ 거짓 뒤집기
-  render();
+  render();                                     // 다시 그리기
 }
 
-function remove(id) {
+function remove(id) {                           // 지우기
   todos = todos.filter((t) => t.id !== id);  // 그 id 만 빼고 남기기
-  render();
+  render();                                     // 다시 그리기
 }
 
 // ③ 이벤트 연결
 form.addEventListener("submit", (event) => {
   event.preventDefault();
   const title = input.value.trim();
-  if (title === "") return;
-  add(title);
-  input.value = "";
+  if (title === "") return;                     // 빈 글이면 아무것도 안 해요
+  add(title);                                   // 데이터에 추가 (+ 다시 그리기)
+  input.value = "";                             // 입력 칸 비우기
 });
 
 render();                                    // 처음 화면 그리기

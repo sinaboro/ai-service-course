@@ -4,26 +4,26 @@
 const courses = [
   { title: "HTML · CSS", level: "입문", hours: 46 },
   { title: "JavaScript", level: "입문", hours: 40 },
-  { title: "FastAPI", level: "초급", hours: 12 },
+  { title: "FastAPI", level: "초급", hours: 12 },   // 강의 하나 = 객체
 ];
 
-const box = document.querySelector("#cards");
+const box = document.querySelector("#cards");   // 카드를 넣을 section
 
 // 카드 하나를 만드는 함수 (4장 함수)
 function makeCard(course) {
   const article = document.createElement("article");
   article.className = "card";
 
-  const h2 = document.createElement("h2");
-  h2.textContent = course.title;
+  const h2 = document.createElement("h2");      // 카드 제목 태그
+  h2.textContent = course.title;                // 글은 textContent 로
 
-  const p = document.createElement("p");
-  p.textContent = `${course.level} · ${course.hours}시간`;
+  const p = document.createElement("p");        // 설명 문단 태그
+  p.textContent = `${course.level} · ${course.hours}시간`;   // "입문 · 40시간"
 
   article.append(h2, p);                     // 여러 개를 한 번에 붙일 수 있어요
-  return article;
+  return article;                               // 만든 카드 돌려주기
 }
 
-for (const c of courses) {
-  box.append(makeCard(c));
+for (const c of courses) {                      // 강의 하나씩
+  box.append(makeCard(c));                      // 카드를 만들어 붙이기
 }

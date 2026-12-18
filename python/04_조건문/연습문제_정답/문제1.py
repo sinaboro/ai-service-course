@@ -3,9 +3,9 @@
 n = 15
 if n % 3 == 0 and n % 5 == 0:
     print("FizzBuzz")
-elif n % 3 == 0:
-    print("Fizz")
-elif n % 5 == 0:
-    print("Buzz")
+elif n % 3 == 0:                                # 위에서 걸러지지 않은 3의 배수
+    print("Fizz")                               # 3의 배수만
+elif n % 5 == 0:                                # 5의 배수
+    print("Buzz")                               # 5의 배수만
 else:
-    print(n)
+    print(n)                                    # 어디에도 안 걸리면 숫자 그대로

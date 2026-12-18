@@ -8,14 +8,14 @@ from pydantic import BaseModel, Field
 app = FastAPI()  # 앱(서버) 만들기 — uvicorn 이 이 app 을 실행해요
 
 
-class Score(BaseModel):
-    name: str
-    kor: int = Field(ge=0, le=100)
-    eng: int = Field(ge=0, le=100)
-    math: int = Field(ge=0, le=100)
+class Score(BaseModel):                         # 받을 본문 모양
+    name: str                                   # 이름
+    kor: int = Field(ge=0, le=100)              # 0 ~ 100 만
+    eng: int = Field(ge=0, le=100)              # 영어
+    math: int = Field(ge=0, le=100)             # 수학
 
 
-@app.post("/score")
-def score(s: Score):
-    total = s.kor + s.eng + s.math
+@app.post("/score")                             # POST /score
+def score(s: Score):                            # 규칙에 맞아야 여기 들어와요
+    total = s.kor + s.eng + s.math              # 세 점수 더하기
     return {"name": s.name, "total": total, "average": round(total / 3, 1)}

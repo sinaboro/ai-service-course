@@ -11,12 +11,12 @@
 </head>
 <body>
   <h1>방명록</h1>
-  <form id="msg-form" class="row">
+  <form id="msg-form" class="row">              // JS 가 submit 을 가로채요
     <input name="name" id="name" placeholder="이름 (10자 이내)" aria-label="이름" size="12">
     <input name="text" id="text" placeholder="남길 말 (100자 이내)" aria-label="남길 말">
-    <button type="submit">등록</button>
+    <button type="submit">등록</button>         // 누르면 submit 이벤트
   </form>
-  <p id="status" aria-live="polite"></p>
-  <ul id="list" class="list"></ul>
+  <p id="status" aria-live="polite"></p>        // aria-live: 바뀌면 화면 낭독기가 읽어요
+  <ul id="list" class="list"></ul>              // 목록이 그려질 곳
 </body>
 </html>

@@ -6,25 +6,25 @@
   <title>합격 예측</title>
   <style>
     body { font-family: "Malgun Gothic", sans-serif; max-width: 480px; margin: 40px auto; padding: 0 16px; }
-    label { display: block; margin: 10px 0 4px; }
-    input { padding: 8px; font-size: 15px; width: 120px; }
-    button { margin-top: 14px; padding: 8px 16px; font-size: 15px; }
+    label { display: block; margin: 10px 0 4px; }   /* 이름표를 한 줄씩 */
+    input { padding: 8px; font-size: 15px; width: 120px; }   /* 입력 칸 크기 */
+    button { margin-top: 14px; padding: 8px 16px; font-size: 15px; }   /* 버튼 크기 */
     #result { margin-top: 16px; padding: 14px; border-radius: 8px; font-size: 18px; min-height: 24px; }
-    .pass { background: #e2f0d9; color: #385723; }
-    .fail { background: #fce4d6; color: #843c0c; }
+    .pass { background: #e2f0d9; color: #385723; }   /* 합격 = 초록 상자 */
+    .fail { background: #fce4d6; color: #843c0c; }   /* 불합격 = 빨강 상자 */
   </style>
 </head>
 <body>
-  <h1>AI 합격 예측</h1>
-  <p>하루 생활 시간을 넣으면, 학습한 모델이 합격 확률을 알려 줘요.</p>
+  <h1>AI 합격 예측</h1>                         <!-- 화면 제목 -->
+  <p>하루 생활 시간을 넣으면, 학습한 모델이 합격 확률을 알려 줘요.</p>   <!-- 안내 문장 -->
 
-  <form id="predict-form">
+  <form id="predict-form">                      <!-- JS 가 submit 을 가로채요 -->
     <label>공부 시간 <input id="study" type="number" step="0.5" value="4.5"></label>
     <label>수면 시간 <input id="sleep" type="number" step="0.5" value="7"></label>
     <label>휴대폰 시간 <input id="phone" type="number" step="0.5" value="2"></label>
-    <button type="submit">예측하기</button>
+    <button type="submit">예측하기</button>     <!-- 누르면 submit 이벤트 -->
   </form>
-  <div id="result"></div>
+  <div id="result"></div>                       <!-- 결과가 나올 자리 -->
 
   <script>
     document.getElementById("predict-form").onsubmit = async (event) => {
@@ -33,20 +33,20 @@
       const body = {
         study_h: Number(document.getElementById("study").value),
         sleep_h: Number(document.getElementById("sleep").value),
-        phone_h: Number(document.getElementById("phone").value),
+        phone_h: Number(document.getElementById("phone").value),   // 휴대폰 시간
       };
       // POST /predict 요청 보내기
       const res = await fetch("/predict", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(body),
+        body: JSON.stringify(body),             // 객체 → JSON 글자
       });
-      const data = await res.json();
-      const box = document.getElementById("result");
-      if (res.ok) {
+      const data = await res.json();            // 응답 JSON → 객체
+      const box = document.getElementById("result");   // 결과 상자
+      if (res.ok) {                             // 200 이면
         const percent = (data.pass_probability * 100).toFixed(1);   // 0.932 → "93.2"
         box.className = data.label === "합격" ? "pass" : "fail";  // 합격이면 초록, 아니면 빨강 상자
-        box.textContent = `합격 확률 ${percent}% → ${data.label}`;
+        box.textContent = `합격 확률 ${percent}% → ${data.label}`;   // 확률과 결과 보여 주기
       } else {
         box.className = "fail";                                    // 422: 범위를 벗어난 값
         box.textContent = `입력 확인: ${data.detail[0].loc.at(-1)} — ${data.detail[0].msg}`;

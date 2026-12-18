@@ -8,13 +8,13 @@ from pydantic import BaseModel, Field
 app = FastAPI()                                    # 앱(서버) 만들기 — uvicorn 이 이 app 을 실행해요
 
 
-class Item(BaseModel):
-    name: str
+class Item(BaseModel):                          # 받을 본문 모양
+    name: str                                   # 상품 이름
     price: int = Field(gt=0)                       # gt: 0 보다 커야 해요 (0 은 안 돼요)
     discount: int = Field(default=0, ge=0, le=50)  # 0 ~ 50 %
 
 
-@app.post("/sale")
-def sale(item: Item):
+@app.post("/sale")                              # POST /sale
+def sale(item: Item):                           # 본문 → Item
     sale_price = item.price * (100 - item.discount) // 100   # // : 소수점 버린 나눗셈
-    return {"name": item.name, "sale_price": sale_price}
+    return {"name": item.name, "sale_price": sale_price}   # 할인된 가격 돌려주기

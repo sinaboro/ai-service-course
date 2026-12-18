@@ -9,9 +9,9 @@ sys.path.insert(0, str(PROJECT))                  # "from app.main import ..." �
 os.environ["MODEL_PATH"] = str(PROJECT / "model" / "pass_model.npz")   # 앱을 불러오기 "전에" 설정
 
 from fastapi.testclient import TestClient                    # 서버를 켜지 않고 코드로 요청을 보내는 도구
-from app.main import create_app
+from app.main import create_app                 # 앱을 만드는 함수
 
-with TestClient(create_app()) as client:
+with TestClient(create_app()) as client:        # with: lifespan(모델 불러오기) 실행
     body = client.post("/predict", json={"study_h": 3, "sleep_h": 7, "phone_h": 2}).json()
     print("키 확인:", {"pass_probability", "label", "model_version"} <= set(body))
-    print(sorted(body))
+    print(sorted(body))                         # 키 이름만 정렬해 보기

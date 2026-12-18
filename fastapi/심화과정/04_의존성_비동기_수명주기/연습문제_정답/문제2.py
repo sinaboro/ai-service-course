@@ -6,20 +6,20 @@ from fastapi.testclient import TestClient  # 서버를 켜지 않고 코드로 �
 
 
 @asynccontextmanager                        # 아래 함수를 lifespan(시작 · 종료 할 일)으로
-async def lifespan(app: FastAPI):
-    app.state.counter = 0
+async def lifespan(app: FastAPI):               # 앱이 켜지고 꺼질 때 할 일
+    app.state.counter = 0                       # 켜질 때: 방문 수 0 으로 시작
     yield                                   # yield 위 = 켜질 때, 아래 = 꺼질 때
 
 
-app = FastAPI(lifespan=lifespan)
+app = FastAPI(lifespan=lifespan)                # lifespan 을 앱에 연결
 
 
-@app.get("/visit")
-def visit(request: Request):
-    request.app.state.counter += 1
-    return {"count": request.app.state.counter}
+@app.get("/visit")                              # GET /visit
+def visit(request: Request):                    # request.app = 이 앱
+    request.app.state.counter += 1              # 부를 때마다 1 늘리기
+    return {"count": request.app.state.counter}   # 지금 방문 수
 
 
-with TestClient(app) as client:
-    for _ in range(3):
-        print(client.get("/visit").json()["count"])
+with TestClient(app) as client:                 # with: lifespan 을 실행하며 켜기
+    for _ in range(3):                          # 세 번 부르기
+        print(client.get("/visit").json()["count"])   # 1, 2, 3

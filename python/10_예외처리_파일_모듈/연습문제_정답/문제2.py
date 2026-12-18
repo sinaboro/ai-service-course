@@ -4,8 +4,8 @@ with open("squares.txt", "w", encoding="utf-8") as f:
     for i in range(1, 6):
         f.write(f"{i ** 2}\n")
 
-total = 0
-with open("squares.txt", "r", encoding="utf-8") as f:
-    for line in f:
-        total += int(line.strip())
-print("제곱의 합:", total)
+total = 0                                       # 읽어서 더할 합계
+with open("squares.txt", "r", encoding="utf-8") as f:   # "r" = 읽기 모드
+    for line in f:                              # 파일을 한 줄씩
+        total += int(line.strip())              # "1\n" → strip → "1" → 숫자
+print("제곱의 합:", total)                      # 1 + 4 + 9 + 16 + 25

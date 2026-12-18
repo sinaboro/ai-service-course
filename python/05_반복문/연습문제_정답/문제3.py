@@ -3,6 +3,6 @@
 value = 1
 count = 0
 while value <= 1000:
-    value *= 2
-    count += 1
-print(f"2를 {count}번 곱하면 {value}")
+    value *= 2                                  # 2를 곱해서 다시 저장
+    count += 1                                  # 곱한 횟수 1 늘리기
+print(f"2를 {count}번 곱하면 {value}")          # 반복이 끝난 뒤 = 처음 1000을 넘은 때

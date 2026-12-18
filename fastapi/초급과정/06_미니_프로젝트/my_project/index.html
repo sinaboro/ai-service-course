@@ -7,9 +7,9 @@
   <title>나의 미니 프로젝트</title>
   <style>
     body { font-family: "Malgun Gothic", sans-serif; max-width: 520px; margin: 30px auto; padding: 0 16px; }
-    form { display: flex; gap: 8px; }
-    input, select, button { padding: 8px; font-size: 15px; }
-    li { margin: 6px 0; }
+    form { display: flex; gap: 8px; }           /* 입력 줄을 가로로 */
+    input, select, button { padding: 8px; font-size: 15px; }   /* 칸 · 버튼 크기 */
+    li { margin: 6px 0; }                       /* 줄 사이 간격 */
   </style>
 </head>
 <body>
@@ -22,22 +22,22 @@
     <select id="score">
       <option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option>
     </select>
-    <button type="submit">저장</button>
+    <button type="submit">저장</button>         <!-- 누르면 form 의 submit 이벤트 -->
   </form>
 
-  <ul id="list"></ul>
+  <ul id="list"></ul>                           <!-- JS 가 목록을 그릴 곳 -->
 
   <script>
     // 목록 그리기 — GET /api/items
     async function loadItems() {
       const res = await fetch("/api/items");
       const items = await res.json();
-      const list = document.getElementById("list");
-      list.innerHTML = "";
-      for (const item of items) {
-        const li = document.createElement("li");
+      const list = document.getElementById("list");   // 목록을 그릴 ul
+      list.innerHTML = "";                      // 비우고 다시 그리기
+      for (const item of items) {               // 항목 하나씩
+        const li = document.createElement("li");   // 한 줄 만들기
         li.textContent = `${item.title} — 별점 ${item.score}`;   // TODO: 보여 줄 모양 바꾸기
-        list.appendChild(li);
+        list.appendChild(li);                   // 줄을 목록에 붙이기
       }
     }
 
@@ -45,18 +45,18 @@
     document.getElementById("item-form").onsubmit = async (event) => {
       event.preventDefault();
       await fetch("/api/items", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
+        method: "POST",                         // 만들기 = POST
+        headers: { "Content-Type": "application/json" },   // 본문이 JSON 이라고 알리기
+        body: JSON.stringify({                  // 객체 → JSON 글자
           title: document.getElementById("title").value,           // TODO: 칸 이름 맞추기
-          score: Number(document.getElementById("score").value),
+          score: Number(document.getElementById("score").value),   // 글자 → 숫자
         }),
       });
-      document.getElementById("title").value = "";
-      loadItems();
+      document.getElementById("title").value = "";   // 제목 칸 비우기
+      loadItems();                              // 목록 다시 그리기
     };
 
-    loadItems();
+    loadItems();                                // 페이지가 열리면 목록부터
   </script>
 </body>
 </html>

@@ -9,18 +9,18 @@
   <link rel="stylesheet" href="regions.css">  <!-- 화면 꾸미기(CSS) 파일 연결 -->
   <style>
     main {
-      display: grid;
-      grid-template-columns: 2fr 1fr;
-      grid-template-areas:
-        "top a"
-        "top b"
-        "ad  ad";
-      gap: 8px;
+      display: grid;                            /* main 을 격자로 */
+      grid-template-columns: 2fr 1fr;           /* 왼쪽 2 : 오른쪽 1 */
+      grid-template-areas:                      /* 칸 이름으로 배치 그리기 */
+        "top a"                                 /* top 이 두 줄을 세로로 차지 */
+        "top b"                                 /* 오른쪽 아래는 b */
+        "ad  ad";                               /* 광고는 맨 아래 한 줄 모두 */
+      gap: 8px;                                 /* 칸 사이 간격 */
     }
-    .top { grid-area: top; }
-    .a   { grid-area: a; }
-    .b   { grid-area: b; }
-    .ad  { grid-area: ad; }
+    .top { grid-area: top; }                    /* 이름 top 칸에 놓기 */
+    .a   { grid-area: a; }                      /* 이름 a 칸에 놓기 */
+    .b   { grid-area: b; }                      /* 이름 b 칸에 놓기 */
+    .ad  { grid-area: ad; }                     /* 이름 ad 칸에 놓기 */
   </style>
 </head>
 <body>

@@ -3,9 +3,9 @@
 from pathlib import Path  # 파일 · 폴더 경로를 다루는 도구
 import cv2  # OpenCV: 영상 처리 도구
 import numpy as np  # 넘파이 (관례적으로 np 라는 별명)
-from cvutil import imread
-img = imread(Path("samples/beach_01.png"))
-hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
+from cvutil import imread                       # 한글 경로도 되는 읽기 함수
+img = imread(Path("samples/beach_01.png"))      # 해변 사진
+hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)      # BGR → HSV (색을 고르기 쉬워요)
 mask = cv2.inRange(hsv, np.array([0, 0, 220]), np.array([179, 40, 255]))
 mask = cv2.morphologyEx(mask, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
 contours, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
@@ -13,4 +13,4 @@ contours, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
 big = [cv2.boundingRect(c) for c in contours if cv2.contourArea(c) >= 100]
 print("흰 물체 수:", len(big))
 for b in big:
-    print("상자 (x, y, w, h):", b)
+    print("상자 (x, y, w, h):", b)              # 상자 하나씩 출력

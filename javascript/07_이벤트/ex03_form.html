@@ -11,12 +11,12 @@
 </head>
 <body>
   <h1>장보기 목록</h1>
-  <form id="add-form">
-    <label for="item">살 것</label>
-    <input id="item" name="item" placeholder="예: 우유">
-    <button type="submit">추가</button>
+  <form id="add-form">                          // JS 가 submit 을 가로채요
+    <label for="item">살 것</label>             // for = 입력 칸의 id
+    <input id="item" name="item" placeholder="예: 우유">   // 입력 칸 (#item)
+    <button type="submit">추가</button>         // 누르면 submit 이벤트
   </form>
-  <p id="message"></p>
-  <ul id="list" class="list"></ul>
+  <p id="message"></p>                          // 안내 글 자리
+  <ul id="list" class="list"></ul>              // 목록이 그려질 곳
 </body>
 </html>

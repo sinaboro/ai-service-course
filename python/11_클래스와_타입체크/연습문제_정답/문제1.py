@@ -3,13 +3,13 @@
 def describe(x):
     if isinstance(x, bool):
         return "불"
-    elif isinstance(x, int):
-        return "정수"
-    elif isinstance(x, float):
-        return "실수"
-    elif isinstance(x, str):
-        return "문자열"
-    return "기타"
+    elif isinstance(x, int):                    # bool 을 먼저 봐야 해요 (True 도 int)
+        return "정수"                           # 정수
+    elif isinstance(x, float):                  # 소수점이 있는 수
+        return "실수"                           # 실수
+    elif isinstance(x, str):                    # 글자
+        return "문자열"                         # 문자열
+    return "기타"                               # 위 어디에도 아니면
 
-for v in [True, 7, 2.5, "a", None]:
-    print(f"{v!r} → {describe(v)}")
+for v in [True, 7, 2.5, "a", None]:             # 값을 하나씩 검사
+    print(f"{v!r} → {describe(v)}")             # !r = 따옴표까지 보이게

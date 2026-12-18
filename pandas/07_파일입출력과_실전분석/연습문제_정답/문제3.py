@@ -9,7 +9,7 @@ HERE = Path(__file__).parent.parent
 
 df = pd.read_csv(HERE / "cafe_sales.csv")
 df["qty"] = df["qty"].fillna(0).astype(int)
-df["amount"] = df["qty"] * df["price"]
-total = df.groupby("store", as_index=False)["amount"].sum()
+df["amount"] = df["qty"] * df["price"]          # 매출 = 수량 × 가격
+total = df.groupby("store", as_index=False)["amount"].sum()   # 매장별로 묶어 매출 합계
 total.to_csv(HERE / "store_total.csv", index=False, encoding="utf-8-sig")
-print(pd.read_csv(HERE / "store_total.csv"))
+print(pd.read_csv(HERE / "store_total.csv"))    # 저장한 파일을 다시 읽어 확인

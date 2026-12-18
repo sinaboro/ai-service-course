@@ -4,19 +4,19 @@ class Shape:
     def area(self):
         return 0
 
-class Square(Shape):
-    def __init__(self, side):
-        self.side = side
+class Square(Shape):                            # Shape 를 물려받는 자식 클래스
+    def __init__(self, side):                   # 한 변 길이를 받아요
+        self.side = side                        # 객체에 저장
 
-    def area(self):
-        return self.side ** 2
+    def area(self):                             # 부모의 area 를 덮어쓰기
+        return self.side ** 2                   # 한 변 × 한 변
 
-class Circle(Shape):
-    def __init__(self, r):
-        self.r = r
+class Circle(Shape):                            # Shape 를 물려받는 자식 클래스
+    def __init__(self, r):                      # 반지름을 받아요
+        self.r = r                              # 객체에 저장
 
-    def area(self):
-        return 3.14 * self.r ** 2
+    def area(self):                             # 원 넓이로 덮어쓰기
+        return 3.14 * self.r ** 2               # 3.14 × 반지름²
 
-for shape in [Square(4), Circle(2)]:
-    print(shape.area())
+for shape in [Square(4), Circle(2)]:            # 종류가 달라도 함께 담을 수 있어요
+    print(shape.area())                         # 각자 자기 area 가 실행돼요

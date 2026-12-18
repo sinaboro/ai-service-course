@@ -7,18 +7,18 @@ from pydantic import BaseModel, Field
 app = FastAPI()  # 앱(서버) 만들기 — uvicorn 이 이 app 을 실행해요
 
 
-class PredictRequest(BaseModel):
-    features: list[float] = Field(min_length=3, max_length=3)
+class PredictRequest(BaseModel):                # 요청 모양
+    features: list[float] = Field(min_length=3, max_length=3)   # 숫자 정확히 3개
 
 
-class PredictResponse(BaseModel):
-    total: float
-    label: str
+class PredictResponse(BaseModel):               # 응답 모양
+    total: float                                # 합계
+    label: str                                  # "high" 또는 "low"
 
 
 @app.post("/predict", response_model=PredictResponse)
-def predict(req: PredictRequest):
-    total = sum(req.features)
+def predict(req: PredictRequest):               # 본문 → PredictRequest
+    total = sum(req.features)                   # 세 값의 합
     # 10 이상이면 "high", 아니면 "low"
     return {"total": total, "label": "high" if total >= 10 else "low"}
 

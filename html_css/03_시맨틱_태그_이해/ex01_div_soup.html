@@ -12,10 +12,10 @@
     .header, header { background: #1f4e79; color: #fff; padding: 12px 24px; }
     .nav ul, nav ul { list-style: none; display: flex; gap: 18px; margin: 0; padding: 0; }
     .nav a, nav a { color: #ffd966; text-decoration: none; }
-    .wrap { display: flex; gap: 16px; padding: 16px 24px; }
+    .wrap { display: flex; gap: 16px; padding: 16px 24px; }   /* 본문 + 사이드 가로 배치 */
     .main, main { flex: 3; background: #fff; padding: 16px; border-radius: 8px; }
     .aside, aside { flex: 1; background: #fff8e1; padding: 16px; border-radius: 8px; }
-    .footer, footer { text-align: center; color: #666; padding: 12px; }
+    .footer, footer { text-align: center; color: #666; padding: 12px; }   /* 바닥글 가운데 */
     /* div 로 제목처럼 보이게 하려면 CSS 로 일일이 꾸며야 해요 */
     .logo { font-size: 20px; font-weight: bold; margin-bottom: 6px; }
     .title { font-size: 20px; font-weight: bold; margin-bottom: 8px; }
@@ -36,8 +36,8 @@
       </ul>
     </div>
   </div>
-  <div class="wrap">
-    <div class="main">
+  <div class="wrap">                            <!-- 뜻 없는 상자 (본문 + 사이드) -->
+    <div class="main">                          <!-- 본문인지 class 를 읽어야 알아요 -->
       <!-- 제목처럼 보이지만 h1 이 아니라서 "제목"으로 인식되지 않아요 -->
       <div class="title">이번 주 프로젝트</div>
       <div class="post">
@@ -45,11 +45,11 @@
         <div>YOLO 로 바다 위 쓰레기를 찾는 모델을 만들었어요.</div>
       </div>
     </div>
-    <div class="aside">
+    <div class="aside">                         <!-- 사이드인지 class 를 읽어야 알아요 -->
       <div class="title">공지</div>
       <div>금요일 발표가 있어요.</div>
     </div>
   </div>
-  <div class="footer">© 2026 AI Lab</div>
+  <div class="footer">© 2026 AI Lab</div>       <!-- 바닥글도 div -->
 </body>
 </html>

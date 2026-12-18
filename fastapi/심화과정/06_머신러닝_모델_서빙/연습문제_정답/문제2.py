@@ -8,10 +8,10 @@ sys.path.insert(0, CHAPTER)                      # model_core, ex01_serving_app 
 os.chdir(CHAPTER)                                # "model/pass_model.npz" 같은 상대 경로가 맞도록
 
 from fastapi.testclient import TestClient        # 서버를 켜지 않고 코드로 요청을 보내는 도구
-from ex01_serving_app import app
+from ex01_serving_app import app                # 이미 만든 서빙 앱 가져오기
 
-hours = [0, 2, 4, 6]
-with TestClient(app) as client:
+hours = [0, 2, 4, 6]                            # 공부 시간 4가지
+with TestClient(app) as client:                 # with: 모델을 불러오며 켜기
     body = {"students": [{"study_h": h, "sleep_h": 7, "phone_h": 2} for h in hours]}
     preds = client.post("/predict/batch", json=body).json()["predictions"]
 for h, p in zip(hours, preds):                   # 공부 시간과 예측 결과를 짝지어 꺼내기

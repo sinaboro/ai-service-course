@@ -9,33 +9,33 @@ os.chdir(CHAPTER)                                # "model/pass_model.npz" 같은
 
 from contextlib import asynccontextmanager       # lifespan(켜질 때 · 꺼질 때 할 일)을 만드는 도구
 import numpy as np                               # 넘파이 (관례적으로 np 라는 별명)
-from fastapi import FastAPI, Request
+from fastapi import FastAPI, Request            # Request: app.state 를 꺼낼 때
 from fastapi.testclient import TestClient        # 서버를 켜지 않고 코드로 요청을 보내는 도구
-from pydantic import BaseModel, Field
-from model_core import PassModel
+from pydantic import BaseModel, Field           # Field: 값 범위 검사
+from model_core import PassModel                # 장 폴더의 모델 클래스
 
 
-class Features(BaseModel):
-    study_h: float = Field(ge=0, le=16)
-    sleep_h: float = Field(ge=0, le=16)
-    phone_h: float = Field(ge=0, le=24)
+class Features(BaseModel):                      # 요청 본문 모양
+    study_h: float = Field(ge=0, le=16)         # 공부 시간 0 ~ 16
+    sleep_h: float = Field(ge=0, le=16)         # 수면 시간 0 ~ 16
+    phone_h: float = Field(ge=0, le=24)         # 휴대폰 시간 0 ~ 24
 
 
 @asynccontextmanager                             # 아래 함수를 lifespan(시작 · 종료 할 일)으로
-async def lifespan(app: FastAPI):
-    app.state.model = PassModel.load("model/pass_model.npz")
+async def lifespan(app: FastAPI):               # 앱이 켜질 때 할 일
+    app.state.model = PassModel.load("model/pass_model.npz")   # 모델을 한 번만 불러 두기
     yield                                        # yield 위 = 켜질 때, 아래 = 꺼질 때
 
 
-app = FastAPI(lifespan=lifespan)
+app = FastAPI(lifespan=lifespan)                # lifespan 연결
 
 
-@app.post("/predict")
-def predict(f: Features, request: Request):
+@app.post("/predict")                           # POST /predict
+def predict(f: Features, request: Request):     # 본문 + 요청 정보
     p = float(request.app.state.model.predict_proba(np.array([[f.study_h, f.sleep_h, f.phone_h]]))[0])
     return {"pass_probability": round(p, 3), "advice": "공부 시간을 늘려 보세요" if p < 0.5 else "지금처럼!"}
 
 
-with TestClient(app) as c:
+with TestClient(app) as c:                      # with: 모델을 불러오며 켜기
     print(c.post("/predict", json={"study_h": 1, "sleep_h": 8, "phone_h": 5}).json())
     print(c.post("/predict", json={"study_h": 5, "sleep_h": 7, "phone_h": 1}).json())

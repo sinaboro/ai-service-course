@@ -7,22 +7,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>색 글꼴 단위</title>
   <style>
-    body { font-family: "Malgun Gothic", sans-serif; }
-    h2 { margin: 8px 0 4px; font-size: 18px; }
-    p { margin: 3px 0; }
+    body { font-family: "Malgun Gothic", sans-serif; }   /* 글꼴 */
+    h2 { margin: 8px 0 4px; font-size: 18px; }   /* 작은 제목 크기 */
+    p { margin: 3px 0; }                        /* 문단 위아래 여백 */
     /* 색 이름 · 16진수 · rgb · 반투명 rgb */
     .c1 { color: tomato; }
     .c2 { color: #2e75b6; }
     .c3 { color: rgb(84 130 53); }
-    .c4 { background: rgb(255 0 0 / 0.15); }
+    .c4 { background: rgb(255 0 0 / 0.15); }    /* rgb(빨 초 파 / 투명도) */
     /* 굵게 · 기울임 · 줄 간격 · 가운데 정렬 · 밑줄 */
     .f1 { font-weight: bold; font-style: italic; line-height: 1.8; text-align: center; text-decoration: underline; }
     /* 단위: px 고정 / rem = 페이지 기본 글자 기준 / em = 부모 글자 기준 / % = 부모 너비 기준 */
     .u-px { font-size: 16px; }
     .u-rem { font-size: 1.5rem; }
     .u-em { font-size: 20px; }
-    .u-em span { font-size: 0.8em; color: #c55a11; }
-    .u-pct { width: 50%; background: #ddebf7; padding: 4px; }
+    .u-em span { font-size: 0.8em; color: #c55a11; }   /* em: 부모 글자 크기의 배수 */
+    .u-pct { width: 50%; background: #ddebf7; padding: 4px; }   /* %: 부모 폭의 절반 */
   </style>
 </head>
 <body>

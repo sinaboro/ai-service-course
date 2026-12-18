@@ -6,10 +6,10 @@ from fastapi.testclient import TestClient  # 서버를 켜지 않고 코드로 �
 app = FastAPI()  # 앱(서버) 만들기 — uvicorn 이 이 app 을 실행해요
 
 
-@app.get("/square/{n}")
-def square(n: int):
-    return {"n": n, "square": n * n}
+@app.get("/square/{n}")                         # {n} = 주소 속 빈칸 (경로 매개변수)
+def square(n: int):                             # n: int → 숫자로 바꿔서 받아요
+    return {"n": n, "square": n * n}            # 사전 → JSON 응답
 
 
 client = TestClient(app)  # app 에 요청을 보내는 "코드 속 브라우저"
-print(client.get("/square/7").json())
+print(client.get("/square/7").json())           # 요청 → 응답 JSON → 사전

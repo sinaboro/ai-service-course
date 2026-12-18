@@ -7,13 +7,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>section 과 article</title>
   <style>
-    body { font-family: "Malgun Gothic", sans-serif; margin: 20px; }
+    body { font-family: "Malgun Gothic", sans-serif; margin: 20px; }   /* 글꼴 · 여백 */
     /* 파란 테두리 = section, 초록 테두리 = article 로 구조를 눈으로 확인 */
     section, article { border: 2px solid; border-radius: 8px; padding: 4px 14px; margin: 10px 0; }
     section { border-color: #2e75b6; }
     article { border-color: #70ad47; background: #f4fbef; }
-    h1 { margin: 0 0 8px; }
-    h2, h3 { margin: 8px 0; }
+    h1 { margin: 0 0 8px; }                     /* 큰 제목 여백 */
+    h2, h3 { margin: 8px 0; }                   /* 작은 제목 여백 */
   </style>
 </head>
 <body>
@@ -30,13 +30,13 @@
         <p>윈도우에서 압축을 풀고 labelImg.exe 를 실행해요.</p>
       </article>
       <article>
-        <h3>YOLO 첫 학습</h3>
+        <h3>YOLO 첫 학습</h3>                   <!-- 글 제목 -->
         <p>에폭 30 번 만에 mAP 0.7 을 넘겼어요.</p>
       </article>
     </section>
 
     <section>
-      <h2>인기 태그</h2>
+      <h2>인기 태그</h2>                        <!-- 단원 제목 -->
       <ul>
         <li>OpenCV</li>
         <li>Keras</li>

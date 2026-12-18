@@ -5,21 +5,21 @@ class Person:
         self.age = age
 
     @property  # 괄호 없이 p.age 로 읽기
-    def age(self):
-        return self._age
+    def age(self):                              # p.age 로 읽을 때
+        return self._age                        # _age 에 진짜 값을 보관
 
     @age.setter  # p.age = 값 을 할 때 실행
-    def age(self, value):
+    def age(self, value):                       # p.age = 값 으로 넣을 때
         if not isinstance(value, int) or isinstance(value, bool):
-            raise TypeError("나이는 int 여야 해요")
-        if not 0 <= value <= 150:
-            raise ValueError("나이는 0 ~ 150 사이여야 해요")
-        self._age = value
+            raise TypeError("나이는 int 여야 해요")   # 자료형이 틀림
+        if not 0 <= value <= 150:               # 0 ~ 150 밖이면
+            raise ValueError("나이는 0 ~ 150 사이여야 해요")   # 범위가 틀림
+        self._age = value                       # 검사를 통과해야 저장
 
-p = Person(25)
-for v in ["서른", 200, 30]:
+p = Person(25)                                  # setter 가 25 를 검사하고 저장
+for v in ["서른", 200, 30]:                     # 틀린 값 2개 + 맞는 값 1개
     try:
-        p.age = v
-    except (TypeError, ValueError) as e:
-        print(f"{type(e).__name__}: {e}")
-print("최종 나이:", p.age)
+        p.age = v                               # setter 가 실행돼요
+    except (TypeError, ValueError) as e:        # 오류가 나도 프로그램은 계속
+        print(f"{type(e).__name__}: {e}")       # 오류 이름: 메시지
+print("최종 나이:", p.age)                      # 틀린 값은 저장되지 않아 30

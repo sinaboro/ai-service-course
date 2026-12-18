@@ -5,23 +5,23 @@ const list = document.querySelector("#members");
 
 async function load(url) {
   status.textContent = "불러오는 중...";          // ① 기다리는 동안 안내
-  status.className = "";
-  list.textContent = "";
+  status.className = "";                        // 색 class 지우기
+  list.textContent = "";                        // 목록 비우기
 
   try {
-    const response = await fetch(url);
+    const response = await fetch(url);          // 파일 요청 → 응답 기다리기
     // ② 404(없음), 500(서버 오류)처럼 실패한 응답이면 직접 오류를 던져요
     if (!response.ok) {
       throw new Error(`서버 응답 오류 (${response.status})`);
     }
-    const members = await response.json();
-    for (const m of members) {
-      const li = document.createElement("li");
-      li.textContent = `${m.name} — ${m.role}`;
-      list.append(li);
+    const members = await response.json();      // 응답 JSON → 배열
+    for (const m of members) {                  // 팀원 하나씩
+      const li = document.createElement("li");   // 목록 한 줄
+      li.textContent = `${m.name} — ${m.role}`;   // "이름 — 역할"
+      list.append(li);                          // 줄을 목록에 붙이기
     }
-    status.textContent = `${members.length}명을 불러왔어요`;
-    status.className = "ok";
+    status.textContent = `${members.length}명을 불러왔어요`;   // 성공 안내
+    status.className = "ok";                    // .ok = 초록 글씨
   } catch (error) {
     // ③ try 안에서 오류가 나면 여기로 와요 (인터넷 끊김, 위에서 던진 오류 등)
     status.textContent = `불러오지 못했어요: ${error.message}`;
