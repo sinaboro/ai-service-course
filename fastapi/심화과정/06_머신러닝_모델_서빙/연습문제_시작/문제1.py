@@ -10,7 +10,10 @@ os.chdir(CHAPTER)                                # "model/pass_model.npz" 같은
 import numpy as np                               # 넘파이 (관례적으로 np 라는 별명)
 from model_core import PassModel
 
-# TODO 1: (여기에 코드를 써 보세요)
+# TODO 1: ① PassModel.load("model/pass_model.npz") 로 모델을 불러와요
+#         ② 학생 한 명도 2차원 배열로 만들어요: np.array([[공부, 수면, 휴대폰]]) (대괄호 두 겹)
+#         ③ model.predict_proba(배열)[0] 으로 첫 번째 학생의 합격 확률을 꺼내요
+#         ④ 확률은 :.3f 로, 모델 버전은 model.version 으로 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   합격 확률: 0.932  (모델 버전 1.0.0)

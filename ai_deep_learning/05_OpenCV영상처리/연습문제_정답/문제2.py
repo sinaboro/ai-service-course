@@ -6,7 +6,7 @@ import numpy as np  # 넘파이 (관례적으로 np 라는 별명)
 from cvutil import imread                       # 한글 경로도 되는 읽기 함수
 
 import os  # 운영체제 기능 (폴더 옮기기)
-os.chdir(Path(__file__).parent.parent)  # samples 폴더 가 있는 장 폴더로 이동 → 어디서 실행해도 같아요
+os.chdir(Path(__file__).parent.parent)  # samples 폴더가 있는 장 폴더로 이동 → 어디서 실행해도 같아요
 
 img = imread(Path("samples/beach_01.png"))      # 해변 사진
 hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)      # BGR → HSV (색을 고르기 쉬워요)

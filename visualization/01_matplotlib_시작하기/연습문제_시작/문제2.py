@@ -9,13 +9,11 @@ IMG = Path("images"); IMG.mkdir(exist_ok=True)   # 그림 저장 폴더 (없으�
 
 days = ["월", "화", "수", "목", "금"]           # 가로축 (요일)
 steps = [8000, 12000, 6500, 10000, 9000]        # 세로축 (걸음 수)
-# TODO 1: 도화지(fig)와 그래프 칸(ax)
-#         label: 범례에 쓸 이름
-#         axhline: 가로선 (빨간 점선)
-#         그래프 제목
-#         label 들을 범례로 표시
-#         그림 파일로 저장
-#         여기까지 오면 저장 성공
+# TODO 1: ① fig, ax = plt.subplots() 로 도화지(fig)와 그래프 칸(ax)을 만들어요
+#         ② ax.plot 으로 days 와 steps 의 선 그래프를 그려요 (label="걸음 수" 는 범례에 쓸 이름)
+#         ③ ax.axhline(높이, color="red", linestyle="--", label="목표") 로 목표 10000 에 빨간 점선 가로선을 그어요
+#         ④ ax.set_title() 로 제목, ax.legend() 로 범례를 붙여요
+#         ⑤ fig.savefig(IMG / "q2_steps.png") 로 저장하고 "저장 완료" 를 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   저장 완료

@@ -3,7 +3,8 @@
 import numpy as np  # 넘파이 (관례적으로 np 라는 별명)
 scores = np.array([[70, 80, 90], [60, 65, 70], [88, 92, 95]])
 weight = np.array([1.0, 1.2, 1.5])
-# TODO 1: (여기에 코드를 써 보세요)
+# TODO 1: ① scores 와 weight 를 곱해요 (weight 가 행마다 되풀이돼 과목끼리 곱해져요)
+#         ② np.round(배열, 1) 로 소수 1자리까지 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   [[ 70.   96.  135. ]

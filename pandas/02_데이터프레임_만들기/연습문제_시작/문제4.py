@@ -8,8 +8,8 @@ rows = [
     {"name": "Park", "age": 28},
 ]
 df = pd.DataFrame(rows)
-# TODO 1: 앞 2줄
-#         (행 수, 열 수)
+# TODO 1: ① df.head(2) 로 앞 2줄을 출력해요
+#         ② df.shape 로 (행 수, 열 수) 를 출력해요
 
 # ▶ 이렇게 나오면 성공
 #     name  age

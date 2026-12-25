@@ -9,7 +9,8 @@ df = pd.DataFrame({
     "salary": [3200, 4500, 3900, 4100, 3600, 5200],   # 연봉
 })
 
-# TODO 1: loc[행 조건, 열 목록]
+# TODO 1: ① df.loc[행 조건, [열 이름 목록]] 모양으로 써요
+#         ② 행 조건은 dept 열이 "Sales" 와 같은지, 열은 name 과 salary → 결과를 출력해요
 
 # ▶ 이렇게 나오면 성공
 #      name  salary

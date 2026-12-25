@@ -7,8 +7,9 @@ import pandas as pd              # 판다스 (관례적으로 pd 라는 별명)
 DATA = Path(__file__).parent.parent / "data"
 df = pd.read_csv(DATA / "titanic.csv")
 
-# TODO 1: True 비율 × 100 = 빈 값 %
-#         0% 인 열은 빼요
+# TODO 1: ① df.isna().mean() 에 100 을 곱해 열마다 빈 값 비율(%)을 구해요 (True 를 1 로 본 평균 = 비율)
+#         ② 비율이 0 보다 큰 열만 남겨요
+#         ③ .sort_values(ascending=False).round(1) 로 큰 순서로 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   Cabin       77.1

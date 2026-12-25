@@ -9,7 +9,8 @@ df = pd.DataFrame({
     "salary": [3200, 4500, 3900, 4100, 3600, 5200],   # 연봉
 })
 
-# TODO 1: 양 끝 값도 포함 (3500 이상 4500 이하)
+# TODO 1: ① df["salary"].between(작은 값, 큰 값) 으로 조건을 만들어요 (양 끝 값도 포함돼요)
+#         ② df.loc[조건, [열 목록]] 으로 name 과 salary 열을 출력해요
 
 # ▶ 이렇게 나오면 성공
 #      name  salary

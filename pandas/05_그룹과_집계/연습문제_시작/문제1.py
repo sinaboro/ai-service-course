@@ -10,9 +10,10 @@ df = pd.DataFrame({
     "qty": [10, 5, 8, 12, 7, 4, 6],
     "price": [4000, 4500, 4500, 4000, 4000, 3500, 3500],
 })
-# TODO 1: 매출 = 수량 × 가격 (열끼리 곱하면 행마다 계산돼요)
+# TODO 1: df["sales"] 열을 만들어요: 수량(qty) 열 × 가격(price) 열
 
-# TODO 2: (여기에 코드를 써 보세요)
+# TODO 2: ① df.groupby("menu")["qty"].sum() 으로 메뉴별 수량 합계를 구해요
+#         ② .sort_values(ascending=False) 로 많은 순으로 정렬해 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   menu

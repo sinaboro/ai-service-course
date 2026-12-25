@@ -15,8 +15,10 @@ DATA = Path(__file__).parent.parent / "data"
 tips = pd.read_csv(DATA / "tips.csv")
 
 df = pd.read_csv(DATA / "students_life.csv")
-# TODO 1: 칸 순서
-#         칸 제목 = 학년 이름만
+# TODO 1: ① sns.catplot(data=df, x="club", y="score", col="grade", kind="bar") 로 학년마다 칸을 나눠 그리고 g 에 담아요 (errorbar=None 은 오차 막대 빼기, col_order=[학년 목록] 은 칸 순서)
+#         ② g.set_titles("{col_name}") 으로 칸 제목을 학년 이름만 남겨요
+#         ③ g.savefig(IMG / "q3_grade_club.png") 로 저장해요
+#         ④ groupby(["grade", "club"]) 로 score 평균을 구해 .round(1).unstack() 으로 표처럼 출력해요 (unstack 은 club 을 열로 펼치기)
 
 # ▶ 이렇게 나오면 성공
 #   club     없음    운동    음악    코딩

@@ -14,9 +14,10 @@ IMG = Path("images"); IMG.mkdir(exist_ok=True)   # 그림 저장 폴더 (없으�
 DATA = Path(__file__).parent.parent / "data"
 tips = pd.read_csv(DATA / "tips.csv")
 
-# TODO 1: 막대 위에 개수 쓰기
-#         그래프 제목
-#         인원 순서대로 개수 확인
+# TODO 1: ① sns.countplot(data=tips, x="size") 로 인원별 손님 수를 그리고 결과를 ax 에 담아요
+#         ② ax.bar_label(ax.containers[0]) 으로 막대 위에 개수를 써요
+#         ③ ax.set_title() 로 제목을 붙이고 ax.figure.savefig(IMG / "q1_size_count.png") 로 저장해요
+#         ④ size 열의 .value_counts().sort_index().tolist() 를 출력해 막대의 숫자와 같은지 확인해요
 
 # ▶ 이렇게 나오면 성공
 #   [4, 156, 38, 37, 5, 4]

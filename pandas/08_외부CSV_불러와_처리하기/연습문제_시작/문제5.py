@@ -8,7 +8,9 @@ import pandas as pd  # 판다스 (관례적으로 pd 라는 별명)
 DATA = Path(__file__).parent.parent / "data"
 
 count = 0
-# TODO 1: (여기에 코드를 써 보세요)
+# TODO 1: ① for chunk in pd.read_csv(DATA / "big_log.csv", chunksize=4000): 로 4000줄씩 나눠 읽어요
+#         ② 반복 안에서 page 열이 "/cart" 인 줄의 개수를 세어 (비교한 뒤 .sum()) count 에 더해요
+#         ③ 반복이 끝난 뒤 "/cart 접속 횟수:" 와 count 를 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   /cart 접속 횟수: 3966

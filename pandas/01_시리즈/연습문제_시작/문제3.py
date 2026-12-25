@@ -2,7 +2,7 @@
 
 import pandas as pd  # 판다스 (관례적으로 pd 라는 별명)
 s = pd.Series(["A", "B", "A", "C", "A", "B"])
-# TODO 1: (여기에 코드를 써 보세요)
+# TODO 1: s.value_counts() 의 결과를 출력해요 (값마다 몇 번 나왔는지 많은 순으로 보여 줘요)
 
 # ▶ 이렇게 나오면 성공
 #   A    3

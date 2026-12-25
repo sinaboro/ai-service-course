@@ -5,7 +5,7 @@ from ultralytics import YOLO  # YOLO 모델을 불러오는 클래스
 from cvutil import imread
 
 import os  # 운영체제 기능 (폴더 옮기기)
-os.chdir(Path(__file__).parent.parent)  # models · datasets 폴더 가 있는 장 폴더로 이동 → 어디서 실행해도 같아요
+os.chdir(Path(__file__).parent.parent)  # models · datasets 폴더가 있는 장 폴더로 이동 → 어디서 실행해도 같아요
 
 model = YOLO("models/best.pt")
 p = sorted(Path("datasets/floats/images/val").glob("*.jpg"))[3]

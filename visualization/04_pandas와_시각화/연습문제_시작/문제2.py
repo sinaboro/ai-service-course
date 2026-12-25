@@ -11,7 +11,11 @@ IMG = Path("images"); IMG.mkdir(exist_ok=True)   # 그림 저장 폴더 (없으�
 DATA = Path(__file__).parent.parent / "data"
 
 import pandas as pd  # 판다스 (관례적으로 pd 라는 별명)
-# TODO 1: (행 수, 열 수)
+# TODO 1: ① pd.read_csv 로 DATA / "store_sales.csv" 를 읽어요 (parse_dates=["date"] 로 날짜로 읽기)
+#         ② store 가 "강남" 인 행만 골라, pivot_table 로 행 date, 열 category, 값 sales 인 표 g 를 만들어요
+#         ③ g.plot(title="...") 으로 선 그래프를 그리고 결과를 ax 에 담아요 (열마다 선이 하나씩 그려져요)
+#         ④ ax.figure.savefig(IMG / "q2_gangnam.png") 로 저장해요
+#         ⑤ g.shape 를 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   (12, 4)

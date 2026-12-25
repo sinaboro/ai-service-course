@@ -62,7 +62,10 @@ function render(todos) {
     li.append(check, title, del);               // 세 개를 한 줄에
     list.append(li);                            // 줄을 목록에 붙이기
   }
-  // TODO 1 (여기를 고쳐요): ⭐ 문제1: 전체 · 남은 · 완료 개수와 진행률(%) 보여 주기
+  // TODO 1 (여기를 고쳐요): ① 전체 · 남은 · 완료 개수와 진행률(%) 보여 주기 → 아래 두 줄을 바꿔요
+  //         ② todos.length 로 전체 개수 total, filter 로 끝난 할 일 개수 done 을 구해요 (남은 개수는 total - done)
+  //         ③ 진행률은 done / total * 100 을 Math.round() 로 반올림해요. 전체가 0개면 나눌 수 없으니 0 으로 정해요 (조건 ? 값1 : 값2)
+  //         ④ summary.textContent 에 "전체 3개 · 남은 2개 · 완료 1개 (33%)" 모양으로 넣어요
   const left = todos.filter((t) => !t.done).length;  // 안 끝난 할 일 개수
   summary.textContent = `남은 할 일 ${left}개 / 전체 ${todos.length}개`;   // 개수 요약
 }

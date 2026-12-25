@@ -7,12 +7,13 @@ app = FastAPI()  # 앱(서버) 만들기 — uvicorn 이 이 app 을 실행해�
 
 @app.get("/bmi")                                # 주소에 빈칸이 없으면 쿼리로 받아요
 def bmi(height: float, weight: float):          # ?height=..&weight=.. 를 숫자로
-    # TODO 1: BMI = 몸무게 ÷ (키 m)²
-    #         소수 첫째 자리까지
+    # TODO 1: ① 키를 100 으로 나눠 m 로 바꾼 뒤 문제의 공식으로 BMI 를 계산해요
+    #         ② {"height": ..., "weight": ..., "bmi": ...} 사전을 return 해요 (bmi 는 round(값, 1) 로 소수 1자리)
     pass  # ← TODO 를 다 쓰면 이 줄은 지워요
 
 client = TestClient(app)  # app 에 요청을 보내는 "코드 속 브라우저"
-# TODO 2: (여기에 코드를 써 보세요)
+# TODO 2: ① client.get("/bmi", params={"height": 175, "weight": 70}) 으로 요청을 보내요 (params 가 ?height=175&weight=70 을 만들어 줘요)
+#         ② 응답에 .json() 을 붙여 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   {'height': 175.0, 'weight': 70.0, 'bmi': 22.9}

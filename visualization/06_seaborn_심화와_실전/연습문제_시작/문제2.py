@@ -15,7 +15,9 @@ DATA = Path(__file__).parent.parent / "data"
 tips = pd.read_csv(DATA / "tips.csv")
 
 df = pd.read_csv(DATA / "students_life.csv")
-# TODO 1: 그래프 제목
+# TODO 1: ① sns.regplot(data=df, x="sleep_h", y="score") 로 점과 추세선을 그리고 ax 에 담아요 (scatter_kws={"alpha": 0.4} 를 더하면 겹친 점이 잘 보여요)
+#         ② ax.set_title() 로 제목을 붙이고 ax.figure.savefig(IMG / "q2_sleep_score.png") 로 저장해요
+#         ③ 두 열의 상관계수를 열1.corr(열2) 로 구해 소수 2자리로 "상관계수:" 와 함께 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   상관계수: -0.66

@@ -7,10 +7,11 @@ import pandas as pd  # 판다스 (관례적으로 pd 라는 별명)
 DATA = Path(__file__).parent.parent / "data"
 
 df = pd.read_csv(DATA / "survey_messy.csv")
-# TODO 1: 정리 전: ' 나이 ' 처럼 공백이 붙어 있어요
+# TODO 1: df.columns.tolist() 로 정리하기 전 열 이름을 출력해요 (' 나이 ' 처럼 공백이 붙은 것을 눈으로 확인)
 
-# TODO 2: 열 이름 앞뒤 공백 없애기
-#         값 앞뒤 공백 없애기 ("부산 " → "부산")
+# TODO 2: ① df.columns.str.strip() 으로 열 이름의 앞뒤 공백을 없애 다시 df.columns 에 넣어요
+#         ② 지역 열도 .str.strip() 으로 값의 앞뒤 공백을 없애 다시 넣어요
+#         ③ 지역 열에 .value_counts() 를 써서 지역별 응답자 수를 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   ['응답자 ', ' 나이 ', '성별', '만족도', '지역 ', '구매금액']

@@ -9,7 +9,9 @@ products = pd.DataFrame({"pid": ["P1", "P2", "P3"],
                          "name": ["볼펜", "공책", "지우개"],
                          "price": [1500, 3000, 500]})
 
-# TODO 1: 열 이름이 다르면 on 대신 left_on(왼쪽 표 열) · right_on(오른쪽 표 열)
+# TODO 1: ① orders.merge(products, left_on=왼쪽 표의 열, right_on=오른쪽 표의 열) 로 합쳐요 (열 이름이 달라서 on 하나로는 안 돼요)
+#         ② qty × price 로 amount 열을 만들어요
+#         ③ name 별 amount 합계를 구하고 많은 순으로 정렬해 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   name

@@ -7,12 +7,16 @@ import pandas as pd              # 판다스 (관례적으로 pd 라는 별명)
 DATA = Path(__file__).parent.parent / "data"
 df = pd.read_csv(DATA / "titanic_clean.csv")
 
-# TODO 1: 형제 · 배우자 + 부모 · 자녀 + 나
+# TODO 1: ① SibSp + Parch + 1(나) 로 FamilySize 열을 만들어요
+#         ② pd.cut(FamilySize 열, bins=[0, 1, 4, 20], labels=["혼자", "소가족", "대가족"]) 으로 Family 열을 만들어요
+#         ③ groupby("Family", observed=True) 로 Survived 평균 × 100 을 구해 .round(1) 로 출력해요
 
-# TODO 2: 글자 → 숫자 (딕셔너리로 바꾸기)
-#         Embarked_C · _Q · _S
+# TODO 2: ① 필요한 열 7개(Survived, Pclass, Sex, Age, Fare, FamilySize, Embarked)만 골라 .copy() 로 ml 을 만들어요
+#         ② Sex 열에 .map({"male": 0, "female": 1}) 을 써서 숫자로 바꿔요
+#         ③ pd.get_dummies(ml, columns=["Embarked"], dtype=int) 로 항구를 0/1 열로 바꿔 다시 ml 에 담아요
 
-# TODO 3: 열이 많아서 세로로 보기
+# TODO 3: ① Path(__file__).parent / "titanic_ml.csv" 에 .to_csv(경로, index=False) 로 저장해요
+#         ② ml.shape, 빈 값 전체 개수 .isna().sum().sum(), 앞 3줄 ml.head(3).T 를 차례로 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   Family

@@ -2,7 +2,8 @@
 
 import numpy as np  # 넘파이 (관례적으로 np 라는 별명)
 rng = np.random.default_rng(seed=1)
-# TODO 1: (여기에 코드를 써 보세요)
+# TODO 1: ① rng.integers(시작, 끝, size=개수) 로 0 또는 1 을 1000개 뽑아요 (끝 숫자는 포함되지 않아요)
+#         ② 앞면이 1 이므로 평균 .mean() 이 앞면 비율이에요 → f-string 의 :.1% 로 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   앞면 비율: 49.1%

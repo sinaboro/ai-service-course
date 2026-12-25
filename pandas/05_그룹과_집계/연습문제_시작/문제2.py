@@ -10,9 +10,10 @@ df = pd.DataFrame({
     "qty": [10, 5, 8, 12, 7, 4, 6],
     "price": [4000, 4500, 4500, 4000, 4000, 3500, 3500],
 })
-# TODO 1: 매출 = 수량 × 가격 (열끼리 곱하면 행마다 계산돼요)
+# TODO 1: df["sales"] 열을 만들어요: 수량(qty) 열 × 가격(price) 열
 
-# TODO 2: (여기에 코드를 써 보세요)
+# TODO 2: ① df.groupby("date") 로 날짜별로 묶어요
+#         ② .agg(새이름=("열", "계산")) 모양으로 total 은 sales 의 "sum", orders 는 sales 의 "count" 를 구해 출력해요
 
 # ▶ 이렇게 나오면 성공
 #          total  orders

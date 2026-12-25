@@ -7,8 +7,10 @@ from pathlib import Path                           # 파일 · 폴더 경로를 
 REQ = Path(__file__).parent.parent / "serving_project" / "requirements.txt"
 
 names = []                                         # 패키지 이름을 모을 리스트
-# TODO 1: re.split: [, >, =, < 중 하나를 만나면 자르기 → 첫 조각이 패키지 이름
-#         예) "uvicorn[standard]>=0.30" → ["uvicorn", "standard]", "", "0.30"] → "uvicorn"
+# TODO 1: ① REQ.read_text(encoding="utf-8").splitlines() 로 한 줄씩 꺼내 반복해요
+#         ② .strip() 으로 앞뒤 공백을 없애고, 빈 줄이거나 "#" 으로 시작하면 continue 로 건너뛰어요
+#         ③ re.split(r"[\[>=<]", 줄) 로 자른 첫 조각 [0] 을 names 에 append 해요 ([ > = < 중 하나를 만나면 잘라요: "uvicorn[standard]>=0.30" → "uvicorn")
+#         ④ 반복이 끝난 뒤 names 를 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   ['fastapi', 'uvicorn', 'numpy', 'pydantic', 'pytest', 'httpx2']

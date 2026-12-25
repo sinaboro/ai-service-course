@@ -8,9 +8,11 @@ import pandas as pd              # 판다스 (관례적으로 pd 라는 별명)
 DATA = Path(__file__).parent.parent / "data"
 df = pd.read_csv(DATA / "titanic_clean.csv")
 
-# TODO 1: (여기에 코드를 써 보세요)
+# TODO 1: ① np.where(조건, "어린이", "어른") 으로 나이(Age)가 12 이하인지에 따라 Who 열을 만들어요
+#         ② pivot_table 로 행 Sex, 열 Who, 값 Survived 평균인 표를 만들고 100 을 곱해 .round(1) 로 출력해요
 
-# TODO 2: 그룹별 생존율을 한 줄 Series 로 → 가장 큰 · 작은 것의 이름(성별, Who)
+# TODO 2: ① groupby(["Sex", "Who"]) 로 Survived 평균 × 100 을 구해 rate 에 담아요
+#         ② 가장 높은 그룹: rate.idxmax() 와 rate.max(), 가장 낮은 그룹: rate.idxmin() 과 rate.min() 을 출력해요 (값은 소수 1자리로)
 
 # ▶ 이렇게 나오면 성공
 #   Who       어른   어린이

@@ -5,7 +5,8 @@ import pandas as pd  # 판다스 (관례적으로 pd 라는 별명)
 jan = pd.Series({"A": 10, "B": 20, "C": 30})
 feb = pd.Series({"B": 5, "C": 15, "D": 25})
 
-# TODO 1: 라벨끼리 맞춰 더해요 → A, D 는 짝이 없어서 NaN
+# TODO 1: ① 설명 글자를 출력하고, jan + feb 를 출력해요 (한쪽에만 있는 A, D 는 NaN 이 돼요)
+#         ② 설명 글자를 출력하고, jan.add(feb, fill_value=0) 을 출력해요 (없는 쪽을 0 으로 보고 더해요)
 
 # ▶ 이렇게 나오면 성공
 #   + 로 더하기 (짝이 없으면 NaN):

@@ -12,8 +12,10 @@ DATA = Path(__file__).parent.parent / "data"
 
 import pandas as pd  # 판다스 (관례적으로 pd 라는 별명)
 df = pd.read_csv(DATA / "store_sales.csv")
-# TODO 1: 카테고리별 합계 → 작은 값부터 정렬
-#         숫자로도 확인
+# TODO 1: ① category 별 sales 합계를 groupby 로 구하고 .sort_values() 로 작은 값부터 정렬해 s 에 담아요 (가로 막대는 아래부터 그려서, 작은 값이 먼저여야 큰 값이 위로 가요)
+#         ② s.plot.barh(title="...") 로 가로 막대를 그리고 결과를 ax 에 담아요
+#         ③ ax.figure.savefig(IMG / "q1_category.png") 로 저장해요
+#         ④ s 를 출력해 숫자로도 확인해요
 
 # ▶ 이렇게 나오면 성공
 #   category

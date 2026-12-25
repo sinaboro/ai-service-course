@@ -15,25 +15,27 @@ from pydantic import BaseModel, Field           # Field: 값 범위 검사
 from model_core import PassModel                # 장 폴더의 모델 클래스
 
 class Features(BaseModel):                      # 요청 본문 모양
-    # TODO 1: 공부 시간 0 ~ 16
-    #         수면 시간 0 ~ 16
-    #         휴대폰 시간 0 ~ 24
+    # TODO 1: ① 칸 세 개를 float 으로 적고 Field(ge=최소, le=최대) 로 범위를 정해요
+    #         ② study_h 는 0 ~ 16, sleep_h 는 0 ~ 16, phone_h 는 0 ~ 24
     pass  # ← TODO 를 다 쓰면 이 줄은 지워요
 
 @asynccontextmanager                             # 아래 함수를 lifespan(시작 · 종료 할 일)으로
 async def lifespan(app: FastAPI):               # 앱이 켜질 때 할 일
-    # TODO 2: 모델을 한 번만 불러 두기
-    #         yield 위 = 켜질 때, 아래 = 꺼질 때
+    # TODO 2: ① PassModel.load("model/pass_model.npz") 로 불러온 모델을 app.state.model 에 담아요 (켜질 때 한 번만)
+    #         ② 그다음 줄에 yield 를 써요
     pass  # ← TODO 를 다 쓰면 이 줄은 지워요
 
 app = FastAPI(lifespan=lifespan)                # lifespan 연결
 
 @app.post("/predict")                           # POST /predict
 def predict(f: Features, request: Request):     # 본문 + 요청 정보
-    # TODO 3: (여기에 코드를 써 보세요)
+    # TODO 3: ① request.app.state.model 의 predict_proba 에 np.array([[f.study_h, f.sleep_h, f.phone_h]]) 를 넣고 [0] 으로 확률을 꺼내 float() 으로 감싸요
+    #         ② {"pass_probability": 소수 3자리 값, "advice": ...} 를 return 해요 (advice 는 확률이 0.5 미만인지에 따라 문제의 두 글 중 하나)
     pass  # ← TODO 를 다 쓰면 이 줄은 지워요
 
-# TODO 4: with: 모델을 불러오며 켜기
+# TODO 4: ① with TestClient(app) as c: 로 켜요 (with 를 써야 모델이 불러와져요)
+#         ② 공부 1 · 수면 8 · 휴대폰 5 인 학생을 "/predict" 로 보내 .json() 을 출력해요
+#         ③ 공부 5 · 수면 7 · 휴대폰 1 인 학생도 보내 advice 가 달라지는지 확인해요
 
 # ▶ 이렇게 나오면 성공
 #   {'pass_probability': 0.014, 'advice': '공부 시간을 늘려 보세요'}

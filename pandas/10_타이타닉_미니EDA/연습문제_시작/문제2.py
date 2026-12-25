@@ -7,8 +7,9 @@ import pandas as pd              # 판다스 (관례적으로 pd 라는 별명)
 DATA = Path(__file__).parent.parent / "data"
 df = pd.read_csv(DATA / "titanic_clean.csv")
 
-# TODO 1: agg(새이름=(열, 통계)) 로 두 가지를 한 번에
-#         비율 → %
+# TODO 1: ① df.groupby("Embarked").agg(새이름=("열", "계산")) 으로 표를 만들어요: passengers 는 Survived 의 "count", survival 은 Survived 의 "mean"
+#         ② survival 열에 100 을 곱하고 .round(1) 해서 % 로 바꿔요
+#         ③ 표를 출력해요
 
 # ▶ 이렇게 나오면 성공
 #             passengers  survival

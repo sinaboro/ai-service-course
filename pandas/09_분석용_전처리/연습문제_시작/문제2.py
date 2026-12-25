@@ -7,9 +7,10 @@ import pandas as pd              # 판다스 (관례적으로 pd 라는 별명)
 DATA = Path(__file__).parent.parent / "data"
 df = pd.read_csv(DATA / "members.csv")
 
-# TODO 1: 쉼표 · "원" 지우기
-#         "없음" → NaN
-#         mean() 은 빈 값을 빼고 계산해요
+# TODO 1: ① spend 열에 .str.replace(",", "") 와 .str.replace("원", "") 를 이어 써서 쉼표와 "원" 을 지워요
+#         ② pd.to_numeric(글자 열, errors="coerce") 로 숫자로 바꿔 다시 spend 에 넣어요 ("없음" 처럼 못 바꾸는 값은 빈 값이 돼요)
+#         ③ 빈 값 개수 .isna().sum() 을 출력해요
+#         ④ 평균 .mean() 을 round() 로 반올림해 출력해요 (빈 값은 빼고 계산돼요)
 
 # ▶ 이렇게 나오면 성공
 #   빈 값: 2

@@ -3,8 +3,9 @@
 import numpy as np  # 넘파이 (관례적으로 np 라는 별명)
 
 rng = np.random.default_rng(0)
-# TODO 1: 정규분포: (평균, 표준편차, 개수)
-#         True 개수 = 조건에 맞는 사람 수
+# TODO 1: ① rng.normal(평균, 표준편차, size=개수) 로 키 1000개를 만들어요
+#         ② 평균 .mean() 과 표준편차 .std() 를 .round(1) 로 소수 1자리까지 출력해요
+#         ③ 180 이상인지 비교한 뒤 .sum() 으로 True 개수(사람 수)를 세어 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   평균    : 169.7

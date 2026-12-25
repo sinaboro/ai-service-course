@@ -5,8 +5,8 @@ import numpy as np  # 넘파이 (관례적으로 np 라는 별명)
 jan = np.array([10, 20, 30])
 feb = np.array([15, 25, 35])
 
-# TODO 1: 1차원 6개
-#         2행 3열 표
+# TODO 1: ① np.hstack([jan, feb]) 로 옆으로 이어 붙인 배열을 출력해요
+#         ② np.vstack([jan, feb]) 로 위아래로 쌓은 배열을 출력해요 (설명 글자를 먼저 한 줄 출력해요)
 
 # ▶ 이렇게 나오면 성공
 #   hstack (옆으로 이어 붙이기): [10 20 30 15 25 35]

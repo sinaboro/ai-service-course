@@ -8,15 +8,14 @@ STOCK = {"apple": 5}                            # 상품: 재고 수량
 
 @app.post("/buy")                               # POST /buy?item=..&qty=..
 def buy(item: str, qty: int):                   # 쿼리 두 개
-    # TODO 1: 없는 상품이면
-    #         404
-    #         재고보다 많이 사면
-    #         재고 줄이기
-    #         남은 수량 알려 주기
+    # TODO 1: ① item 이 STOCK 에 없으면 raise HTTPException(404, "없는 상품")
+    #         ② qty 가 남은 재고보다 많으면 raise HTTPException(400, "재고 부족 (남은 수량 …)") (f-string 으로 남은 수량을 넣어요)
+    #         ③ 재고에서 qty 를 빼고 {"item": ..., "left": 남은 수량} 을 return 해요
     pass  # ← TODO 를 다 쓰면 이 줄은 지워요
 
 client = TestClient(app)  # app 에 요청을 보내는 "코드 속 브라우저"
-# TODO 2: 3개 → 200, 남은 2
+# TODO 2: ① client.post("/buy?item=apple&qty=3") 을 보내 상태 코드와 내용을 출력해요 (200, 2개 남음)
+#         ② qty=8 로 한 번 더 보내 상태 코드와 내용을 출력해요 (400)
 
 # ▶ 이렇게 나오면 성공
 #   200 {'item': 'apple', 'left': 2}

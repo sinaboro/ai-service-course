@@ -5,10 +5,11 @@ import pandas as pd  # 판다스 (관례적으로 pd 라는 별명)
 df = pd.DataFrame({"name": [" kim", "LEE ", "park"],
                    "phone": ["010-1234-5678", "010 9876 5432", "01055556666"]})
 
-# TODO 1: .str 로 글자 함수를 열 전체에: strip(앞뒤 공백 없애기) → title(첫 글자만 대문자)
+# TODO 1: name 열에 .str.strip() 으로 앞뒤 공백을 없애고, 이어서 .str.title() 로 첫 글자만 대문자로 바꿔 다시 name 열에 넣어요
 
-# TODO 2: 숫자가 아닌 글자(\D)를 모두 지워서 숫자 11자리만 남겨요
-#         앞 3자리 - 가운데 4자리 - 뒤 4자리로 다시 이어 붙여요
+# TODO 2: ① phone 열에 .str.replace(r"\D", "", regex=True) 를 써서 숫자가 아닌 글자를 모두 지워요 (\D 는 "숫자가 아닌 글자")
+#         ② .apply(lambda d: ...) 로 앞 3자리 · 가운데 4자리 · 뒤 4자리를 "-" 로 이어 다시 phone 열에 넣어요
+#         ③ df 를 출력해요
 
 # ▶ 이렇게 나오면 성공
 #      name          phone

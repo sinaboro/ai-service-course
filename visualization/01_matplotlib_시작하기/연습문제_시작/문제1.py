@@ -7,13 +7,11 @@ plt.rcParams["font.family"] = {"Windows": "Malgun Gothic", "Darwin": "AppleGothi
 plt.rcParams["axes.unicode_minus"] = False  # 마이너스(-) 기호가 네모로 깨지지 않게
 IMG = Path("images"); IMG.mkdir(exist_ok=True)   # 그림 저장 폴더 (없으면 만들기)
 
-# TODO 1: 1 ~ 10 (11 은 빠져요)
-#         x 의 각 값을 제곱
-#         marker="o": 점마다 동그라미
-#         그래프 제목
-#         가로축 이름
-#         세로축 이름
-#         파일이 생겼으면 True
+# TODO 1: ① range 로 1 ~ 10 리스트 x 를 만들고, 컴프리헨션으로 각 값을 제곱한 리스트 y 를 만들어요
+#         ② plt.plot(x, y, marker="o") 로 점이 있는 선 그래프를 그려요
+#         ③ plt.title() 로 제목을, plt.xlabel() · plt.ylabel() 로 축 이름을 붙여요
+#         ④ plt.savefig(IMG / "q1_square.png", dpi=100, bbox_inches="tight") 로 저장해요
+#         ⑤ (IMG / "q1_square.png").exists() 로 파일이 생겼는지 "저장:" 과 함께 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   저장: True

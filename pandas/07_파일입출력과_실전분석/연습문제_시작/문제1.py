@@ -8,7 +8,9 @@ import pandas as pd  # 판다스 (관례적으로 pd 라는 별명)
 HERE = Path(__file__).parent.parent
 
 df = pd.read_csv(HERE / "cafe_sales.csv")
-# TODO 1: (여기에 코드를 써 보세요)
+# TODO 1: ① qty 열의 빈 값을 .fillna(0) 으로 채우고 .astype(int) 로 정수로 바꿔 다시 qty 열에 넣어요
+#         ② qty × price 로 amount(매출) 열을 만들어요
+#         ③ category 별 amount 합계를 groupby 로 구해 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   category

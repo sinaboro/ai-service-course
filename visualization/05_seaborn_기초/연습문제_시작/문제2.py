@@ -14,7 +14,9 @@ IMG = Path("images"); IMG.mkdir(exist_ok=True)
 DATA = Path(__file__).parent.parent / "data"
 tips = pd.read_csv(DATA / "tips.csv")
 
-# TODO 1: (여기에 코드를 써 보세요)
+# TODO 1: ① sns.boxplot(data=tips, x=..., y=..., hue=...) 에 가로 time, 세로 tip, 색 구분 smoker 를 넣어 그리고 ax 에 담아요
+#         ② ax.set_title() 로 제목을 붙이고 ax.figure.savefig(IMG / "q2_time_box.png") 로 저장해요
+#         ③ groupby(["time", "smoker"]) 로 tip 의 중앙값 .median() 을 구해 .round(2).to_dict() 로 출력해요 (상자 가운데 선의 값이에요)
 
 # ▶ 이렇게 나오면 성공
 #   {('Dinner', 'No'): 3.0, ('Dinner', 'Yes'): 3.0, ('Lunch', 'No'): 2.18, ('Lunch', 'Yes'): 2.5}

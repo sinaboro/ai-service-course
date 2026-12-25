@@ -8,9 +8,10 @@ import pandas as pd  # 판다스 (관례적으로 pd 라는 별명)
 HERE = Path(__file__).parent.parent
 
 df = pd.read_csv(HERE / "cafe_sales.csv")
-# TODO 1: 매출 = 수량 × 가격
-#         매장별로 묶어 매출 합계
-#         저장한 파일을 다시 읽어 확인
+# TODO 1: ① qty 의 빈 값을 0 으로 채워 정수로 바꾸고, qty × price 로 amount 열을 만들어요
+#         ② groupby("store", as_index=False) 로 매장별 amount 합계를 구해요 (as_index=False 는 store 를 보통 열로 남겨요)
+#         ③ .to_csv(HERE / "store_total.csv", index=False, encoding="utf-8-sig") 로 저장해요
+#         ④ 저장한 파일을 pd.read_csv 로 다시 읽어 출력해요
 
 # ▶ 이렇게 나오면 성공
 #        store  amount

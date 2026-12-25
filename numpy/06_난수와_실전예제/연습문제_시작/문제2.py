@@ -2,7 +2,9 @@
 
 import numpy as np  # 넘파이 (관례적으로 np 라는 별명)
 rng = np.random.default_rng(seed=3)
-# TODO 1: (여기에 코드를 써 보세요)
+# TODO 1: ① rng.integers 로 1 ~ 100 정수 20개를 만들어요 (100 이 나오려면 끝을 101 로)
+#         ② 50 이상인 값만 골라 변수에 담아요
+#         ③ 고른 값의 개수 .size 와 평균 .mean() (:.1f) 을 f-string 으로 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   50 이상: 7개, 평균 73.7

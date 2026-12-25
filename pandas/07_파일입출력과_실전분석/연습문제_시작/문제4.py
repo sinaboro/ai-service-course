@@ -7,7 +7,9 @@ import pandas as pd  # 판다스 (관례적으로 pd 라는 별명)
 HERE = Path(__file__).parent.parent
 
 df = pd.read_csv(HERE / "cafe_sales.csv")
-# TODO 1: isna(): 빈 칸이면 True → 열마다 True 개수 더하기
+# TODO 1: ① df.shape 를 출력해요
+#         ② df.columns.tolist() 로 열 이름 목록을 출력해요
+#         ③ df.isna().sum() 으로 열마다 빈 값이 몇 개인지 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   (15, 6)

@@ -8,8 +8,9 @@ df = pd.DataFrame([
     {"name": "Park", "age": 28},
 ])
 
-# TODO 1: {옛 이름: 새 이름}
-#         이름 열을 행 라벨로
+# TODO 1: ① df.rename(columns={...}) 로 열 이름 두 개를 한글로 바꿔 다시 df 에 담아요
+#         ② df.set_index("이름") 으로 이름 열을 인덱스로 만들어 다시 df 에 담아요
+#         ③ df 를 출력해요
 
 # ▶ 이렇게 나오면 성공
 #         나이

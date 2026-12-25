@@ -7,7 +7,9 @@ import pandas as pd  # 판다스 (관례적으로 pd 라는 별명)
 # 그래서 이 파일의 위치를 기준으로 경로를 만들어요. (어느 폴더에서 실행해도 동작 — 1-2절)
 DATA = Path(__file__).parent.parent / "data"
 
-# TODO 1: 파일마다 읽은 표들을 위아래로 합치기
+# TODO 1: ① sorted((DATA / "monthly").glob("*.csv")) 로 폴더 안의 CSV 파일 목록을 만들어요
+#         ② 파일마다 pd.read_csv 로 읽어 리스트에 모으고, pd.concat(리스트, ignore_index=True) 로 합쳐요
+#         ③ product 별 qty 합계를 구하고 많은 순으로 정렬해 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   product

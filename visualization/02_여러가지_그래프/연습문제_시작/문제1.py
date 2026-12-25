@@ -9,13 +9,11 @@ IMG = Path("images"); IMG.mkdir(exist_ok=True)   # 그림 저장 폴더 (없으�
 
 subjects = ["국어", "영어", "수학", "과학"]     # 막대 이름
 avg = [78, 85, 72, 80]                          # 막대 높이
-# TODO 1: 도화지(fig)와 그래프 칸(ax)
-#         세로 막대 (bars 에 막대들을 받아 둬요)
-#         막대 위에 값 쓰기
-#         세로축 0 ~ 100
-#         그래프 제목
-#         그림 파일로 저장
-#         여기까지 오면 저장 성공
+# TODO 1: ① fig, ax = plt.subplots() 로 도화지(fig)와 그래프 칸(ax)을 만들어요
+#         ② ax.bar(subjects, avg) 로 세로 막대를 그리고, 결과를 bars 에 담아 둬요
+#         ③ ax.bar_label(bars) 로 막대 위에 값을 써요
+#         ④ ax.set_ylim(0, 100) 으로 세로축을 0 ~ 100 으로 맞추고 ax.set_title() 로 제목을 붙여요
+#         ⑤ fig.savefig(IMG / "q1_subject_bar.png") 로 저장하고 "저장 완료" 를 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   저장 완료

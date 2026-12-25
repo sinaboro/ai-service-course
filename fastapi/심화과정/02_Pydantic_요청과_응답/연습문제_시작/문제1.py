@@ -7,18 +7,19 @@ from pydantic import BaseModel, Field
 app = FastAPI()  # 앱(서버) 만들기 — uvicorn 이 이 app 을 실행해요
 
 class Review(BaseModel):                        # 요청 본문(JSON)의 모양
-    # TODO 1: 상품 이름 (꼭 필요)
-    #         ge=1, le=5: 1 이상 5 이하
-    #         안 보내면 "", 최대 50자
+    # TODO 1: ① 칸 세 개를 "이름: 자료형" 모양으로 적어요. product 는 str
+    #         ② stars 는 int 이고 = Field(ge=1, le=5) 로 1 이상 5 이하만 받아요
+    #         ③ comment 는 str 이고 = Field(default="", max_length=50) 으로 안 보내도 되고 50자까지만 받아요
     pass  # ← TODO 를 다 쓰면 이 줄은 지워요
 
 @app.post("/reviews")                           # POST /reviews
 def create_review(r: Review):                   # 본문이 Review 모양인지 자동 검사
-    # TODO 2: 필요한 두 칸만 돌려주기
+    # TODO 2: r.product 와 r.stars 를 꺼내 {"product": ..., "stars": ...} 를 return 해요
     pass  # ← TODO 를 다 쓰면 이 줄은 지워요
 
 client = TestClient(app)  # app 에 요청을 보내는 "코드 속 브라우저"
-# TODO 3: 200 과 응답 내용
+# TODO 3: ① client.post("/reviews", json={...}) 로 올바른 리뷰(별 5개)를 보내 상태 코드와 응답 내용을 출력해요
+#         ② stars=7 인 리뷰를 보내 .status_code 만 출력해요 (규칙을 어겨서 422)
 
 # ▶ 이렇게 나오면 성공
 #   200 {'product': '마우스', 'stars': 5}

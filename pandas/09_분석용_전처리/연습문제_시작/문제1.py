@@ -7,9 +7,9 @@ import pandas as pd              # 판다스 (관례적으로 pd 라는 별명)
 DATA = Path(__file__).parent.parent / "data"
 df = pd.read_csv(DATA / "members.csv")
 
-# TODO 1: 앞에 똑같은 행이 있으면 True → 개수
-#         열별 빈 값 개수
-#         새 표를 돌려주니 다시 df 에 담아요
+# TODO 1: ① df.duplicated().sum() 으로 중복 행 수를 세어 출력해요 (앞에 똑같은 행이 있으면 True)
+#         ② df.isna().sum() 으로 열별 빈 값 개수를 출력해요
+#         ③ df.drop_duplicates() 로 중복을 지워 다시 df 에 담고 shape 를 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   중복 행 수: 3

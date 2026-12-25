@@ -15,8 +15,10 @@ DATA = Path(__file__).parent.parent / "data"
 tips = pd.read_csv(DATA / "tips.csv")
 
 order = ["Thur", "Fri", "Sat", "Sun"]
-# TODO 1: %.0f = 소수점 없이
-#         그래프 제목
+# TODO 1: ① sns.barplot(data=tips, x="day", y="total_bill", order=order) 에 힌트의 estimator="sum", errorbar=None 을 더해 그리고 ax 에 담아요 (estimator 를 안 쓰면 합계가 아니라 평균이 그려져요)
+#         ② ax.bar_label(ax.containers[0], fmt="%.0f") 로 막대 위에 값을 소수점 없이 써요
+#         ③ ax.set_title() 로 제목을 붙이고 ax.figure.savefig(IMG / "q3_day_sum.png") 로 저장해요
+#         ④ groupby("day") 로 total_bill 합계를 구해 .reindex(order).round(0).tolist() 로 출력해요 (reindex 는 요일 순서 맞추기)
 
 # ▶ 이렇게 나오면 성공
 #   [1096.0, 326.0, 1778.0, 1627.0]

@@ -5,8 +5,8 @@ import pandas as pd  # 판다스 (관례적으로 pd 라는 별명)
 # 과일 이름이 라벨(index), 가격이 값
 prices = pd.Series({"사과": 1500, "바나나": 800, "딸기": 4000, "포도": 3000})
 
-# TODO 1: 모든 값에 한 번에 × 1.1, 소수는 버려서 정수로
-#         True 개수 세기
+# TODO 1: ① prices 전체에 1.1 을 곱하고 .astype(int) 로 정수로 바꿔 new_prices 에 담아 출력해요
+#         ② new_prices 가 2000 이하인지 비교하고 .sum() 으로 True 개수를 세어 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   사과     1650

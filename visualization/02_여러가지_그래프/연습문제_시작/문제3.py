@@ -9,15 +9,11 @@ IMG = Path("images"); IMG.mkdir(exist_ok=True)   # 그림 저장 폴더 (없으�
 
 ad = [1, 2, 3, 4, 5, 6]                         # 가로축 (광고비)
 sales = [12, 15, 21, 24, 30, 31]                # 세로축 (매출)
-# TODO 1: 도화지(fig)와 그래프 칸(ax)
-#         s=80: 점 크기
-#         광고비와 매출을 짝지어 꺼내기
-#         점 오른쪽(+0.1)에 값 쓰기
-#         가로축 이름
-#         세로축 이름
-#         그래프 제목
-#         그림 파일로 저장
-#         여기까지 오면 저장 성공
+# TODO 1: ① fig, ax = plt.subplots() 로 도화지(fig)와 그래프 칸(ax)을 만들어요
+#         ② ax.scatter(ad, sales, s=80) 으로 산점도를 그려요 (s 는 점 크기)
+#         ③ for 와 zip 으로 광고비와 매출을 한 쌍씩 꺼내, ax.text(가로 위치, 세로 위치, 글자) 로 점 옆에 매출 값을 써요 (가로에 0.1 을 더하면 점과 안 겹쳐요)
+#         ④ ax.set_xlabel(), ax.set_ylabel(), ax.set_title() 로 축 이름과 제목을 붙여요
+#         ⑤ fig.savefig(IMG / "q3_ad_scatter.png") 로 저장하고 "저장 완료" 를 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   저장 완료

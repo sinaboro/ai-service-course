@@ -9,7 +9,8 @@ df = pd.DataFrame({
     "salary": [3200, 4500, 3900, 4100, 3600, 5200],   # 연봉
 })
 
-# TODO 1: 목록 안에 있으면 True
+# TODO 1: ① df["dept"].isin([부서 목록]) 으로 IT 또는 HR 이면 True 인 조건을 만들어요
+#         ② df.loc[조건, [열 목록]] 으로 name 과 dept 열을 출력해요
 
 # ▶ 이렇게 나오면 성공
 #      name dept

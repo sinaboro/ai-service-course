@@ -10,8 +10,10 @@ OUT = Path(__file__).parent      # 결과 사진은 이 파일 옆에 저장
 
 img = np.array(Image.open(IMG / "scene.png"))   # 사진 → (세로, 가로, 3) 배열
 
-# TODO 1: 세로 150 부터 끝까지, 가로는 전부
-#         배열 → 사진 파일
+# TODO 1: ① 슬라이싱으로 세로는 150부터 끝까지, 가로는 전부 잘라 grass 에 담아요
+#         ② "잘라낸 shape:" 와 함께 grass.shape 를 출력해요
+#         ③ Image.fromarray(배열).save(OUT / "결과_문제2.png") 로 사진 파일로 저장해요
+#         ④ "저장 완료" 를 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   잘라낸 shape: (50, 300, 3)

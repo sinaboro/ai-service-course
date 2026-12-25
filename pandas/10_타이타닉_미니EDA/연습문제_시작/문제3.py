@@ -7,7 +7,9 @@ import pandas as pd              # 판다스 (관례적으로 pd 라는 별명)
 DATA = Path(__file__).parent.parent / "data"
 df = pd.read_csv(DATA / "titanic_clean.csv")
 
-# TODO 1: (여기에 코드를 써 보세요)
+# TODO 1: ① df.groupby("Pclass").agg(...) 로 fare(Fare 평균), age(Age 평균), survival(Survived 평균) 세 열을 만들어요
+#         ② survival 열에 100 을 곱해 % 로 바꿔요
+#         ③ .round(1) 로 소수 1자리까지 출력해요
 
 # ▶ 이렇게 나오면 성공
 #           fare   age  survival

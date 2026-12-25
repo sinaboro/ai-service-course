@@ -5,8 +5,8 @@ import pandas as pd  # 판다스 (관례적으로 pd 라는 별명)
 # 과일 이름이 라벨(index), 가격이 값
 prices = pd.Series({"사과": 1500, "바나나": 800, "딸기": 4000, "포도": 3000})
 
-# TODO 1: ascending=False: 큰 값부터 (내림차순)
-#         최솟값의 라벨(이름)
+# TODO 1: ① prices.sort_values(ascending=False) 로 비싼 것부터 정렬해 출력해요
+#         ② prices.idxmin() 으로 가장 싼 과일의 이름(라벨)을 구해 "가장 싼 과일:" 과 함께 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   딸기     4000

@@ -7,16 +7,19 @@ import pandas as pd              # 판다스 (관례적으로 pd 라는 별명)
 DATA = Path(__file__).parent.parent / "data"
 df = pd.read_csv(DATA / "members_clean.csv")
 
-# TODO 1: 회원 번호는 학습에 쓸모없는 열
+# TODO 1: df.drop(columns=["member_id"]) 로 회원 번호 열을 빼고 다시 df 에 담아요 (번호는 학습에 도움이 안 돼요)
 
-# TODO 2: 1) 이상치 잘라내기: spend 의 IQR 위쪽 경계보다 큰 값은 경계 값으로
+# TODO 2: ① spend 의 q1, q3 를 .quantile() 로 구해 위쪽 경계 q3 + 1.5 × (q3 - q1) 을 계산해요
+#         ② spend 열에 .clip(upper=경계) 를 써서 경계보다 큰 값을 경계 값으로 낮춰요
 
-# TODO 3: 2) 원-핫 인코딩: 글자 열 → 0/1 열 여러 개
+# TODO 3: pd.get_dummies(df, columns=[글자 열 3개], dtype=int) 로 gender · region · channel 을 0/1 열로 바꿔 다시 df 에 담아요
 
-# TODO 4: 3) 최소-최대 스케일링: 0 ~ 1 로 (이상치를 먼저 처리해서 값이 고르게 퍼져요)
+# TODO 4: ① for 로 visits 와 spend 열을 하나씩 처리해요
+#         ② (값 - 최솟값) ÷ (최댓값 - 최솟값) 으로 0 ~ 1 사이로 바꿔 다시 넣어요
 
-# TODO 5: 열별 합계를 한 번 더 더해 전체 개수
-#         열이 많아서 행 ↔ 열을 바꿔 세로로 보기
+# TODO 5: ① df.shape 와 열 목록 df.columns.tolist() 를 출력해요
+#         ② df.isna().sum().sum() 으로 빈 값 전체 개수를 출력해요
+#         ③ df.head(3).round(2).T 로 앞 3줄을 세로로 돌려 출력해요 (열이 많을 때 보기 편해요)
 
 # ▶ 이렇게 나오면 성공
 #   (60, 12)

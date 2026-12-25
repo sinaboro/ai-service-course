@@ -5,8 +5,8 @@ import pandas as pd  # 판다스 (관례적으로 pd 라는 별명)
 df = pd.DataFrame({"name": ["Kim", "Lee", "Park", "Choi"],
                    "score": [88, None, 75, None]})   # None 은 빈 값(NaN)이 돼요
 
-# TODO 1: 빈 값이 있는 행을 지운 새 표
-#         빈 값을 0 으로 채운 새 표 (원래 df 는 그대로)
+# TODO 1: ① df.dropna() 로 빈 값이 있는 행을 지운 표를 출력해요
+#         ② df.fillna(0) 으로 빈 값을 0 으로 채운 표를 출력해요 (둘 다 새 표를 돌려주고 df 는 그대로예요)
 
 # ▶ 이렇게 나오면 성공
 #      name  score

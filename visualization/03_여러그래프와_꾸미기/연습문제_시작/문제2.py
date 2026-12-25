@@ -9,13 +9,11 @@ IMG = Path("images"); IMG.mkdir(exist_ok=True)   # 그림 저장 폴더 (없으�
 
 data = {"강남": [50, 60, 70, 65], "홍대": [40, 55, 50, 70], "잠실": [30, 35, 45, 50]}
 q = ["1분기", "2분기", "3분기", "4분기"]        # 가로축 이름표
-# TODO 1: 칸과 (지점, 매출)을 짝지어 꺼내기
-#         칸마다 막대 그래프
-#         칸 제목 = 지점 이름
-#         세 칸 전체의 세로축 이름
-#         제목 · 글자가 겹치지 않게 간격 정리
-#         그림 파일로 저장
-#         여기까지 오면 저장 성공
+# TODO 1: ① fig, axes = plt.subplots(1, 3, figsize=(11, 3.5), sharey=True) 로 칸 세 개를 만들어요 (sharey=True 는 세로축 눈금을 똑같이 맞춰요)
+#         ② for ax, (name, vals) in zip(axes, data.items()): 로 칸과 지점을 한 쌍씩 꺼내요
+#         ③ 반복 안에서 ax.bar 로 분기별 매출 막대를 그리고 ax.set_title() 에 지점 이름을 넣어요
+#         ④ 반복이 끝난 뒤 fig.supylabel() 로 세로축 이름을 붙이고 fig.tight_layout() 으로 정리해요
+#         ⑤ fig.savefig(IMG / "q2_branches.png") 로 저장하고 "저장 완료" 를 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   저장 완료

@@ -54,7 +54,9 @@ function render(todos) {
     const title = document.createElement("span");   // 제목 글
     title.textContent = todo.title;           // textContent: 글자로만 넣어서 안전해요
 
-    // TODO 1 (여기에 더해요): title 에 dblclick 이벤트를 달아요 → prompt 로 새 제목을 받고(취소하면 null) renameTodo 부르기
+    // TODO 1 (여기에 더해요): ① 제목을 더블클릭하면 바꾸기 → title.addEventListener("dblclick", () => { … }) 를 써요
+    //         ② prompt("새 제목을 입력하세요", todo.title) 로 새 제목을 받아요 (취소를 누르면 null)
+    //         ③ null 이 아니고 빈 글도 아닐 때만 renameTodo(todo.id, 새 제목) 을 불러요 (.trim() 으로 앞뒤 빈칸 없애기)
     const del = document.createElement("button");   // 삭제 버튼
     del.className = "delete";                   // 빨간 삭제 버튼 모양
     del.textContent = "삭제";                   // 버튼 글자
@@ -100,7 +102,10 @@ async function toggleTodo(id, done) {
   }
 }
 
-// TODO 2 (여기에 더해요): renameTodo(id, title) 함수 — PATCH 로 title 을 보내고 loadTodos() 로 다시 그리기
+// TODO 2 (여기에 더해요): ① async function renameTodo(id, title) { … } 함수를 만들어요
+//         ② try 안: await request(`${API}/${id}`, jsonOptions("PATCH", { title: title })) 로 제목만 보내요
+//         ③ await loadTodos() 로 목록을 다시 그리고, showStatus("제목을 바꿨어요", "ok") 로 알려요
+//         ④ catch 안: showStatus 로 오류 문구를 "error" 로 보여 줘요 (바로 아래 deleteTodo 와 같은 모양이에요)
 
 // 삭제 (DELETE)
 async function deleteTodo(id) {

@@ -10,10 +10,11 @@ df = pd.DataFrame({
     "qty": [10, 5, 8, 12, 7, 4, 6],
     "price": [4000, 4500, 4500, 4000, 4000, 3500, 3500],
 })
-# TODO 1: 매출 = 수량 × 가격 (열끼리 곱하면 행마다 계산돼요)
+# TODO 1: df["sales"] 열을 만들어요: 수량(qty) 열 × 가격(price) 열
 
-# TODO 2: transform: 그룹 평균을 "원래 행 수 그대로" 돌려줘요 → 행마다 자기 매장의 평균이 붙어요
-#         (보기 좋게 반올림해서 정수로 바꿔요)
+# TODO 2: ① 문제의 힌트처럼 매장(store)별 sales 평균을 transform 으로 구해요 (행마다 자기 매장의 평균이 붙어요)
+#         ② .round().astype(int) 로 정수로 바꿔 df["store_avg"] 열에 넣어요
+#         ③ sales 가 store_avg 보다 큰 행만 골라 출력해요
 
 # ▶ 이렇게 나오면 성공
 #       date    store    menu  qty  price  sales  store_avg

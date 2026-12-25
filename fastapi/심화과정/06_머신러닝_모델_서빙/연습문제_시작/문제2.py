@@ -11,8 +11,10 @@ from fastapi.testclient import TestClient        # 서버를 켜지 않고 코�
 from ex01_serving_app import app                # 이미 만든 서빙 앱 가져오기
 
 hours = [0, 2, 4, 6]                            # 공부 시간 4가지
-# TODO 1: with: 모델을 불러오며 켜기
-#         공부 시간과 예측 결과를 짝지어 꺼내기
+# TODO 1: ① with TestClient(app) as client: 로 켜요 (with 를 써야 모델이 불러와져요)
+#         ② 보낼 본문 {"students": [{"study_h": ..., "sleep_h": 7, "phone_h": 2}, …]} 을 hours 로 컴프리헨션을 써서 만들어요
+#         ③ client.post("/predict/batch", json=본문).json()["predictions"] 로 예측 목록을 받아요
+#         ④ for 와 zip 으로 공부 시간과 예측을 한 쌍씩 꺼내 "pass_probability"(:.1%)와 "label" 을 출력해요
 
 # ▶ 이렇게 나오면 성공
 #   공부 0시간 → 1.1% (불합격)

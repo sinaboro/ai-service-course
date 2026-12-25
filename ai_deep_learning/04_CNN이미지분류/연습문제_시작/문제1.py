@@ -3,10 +3,10 @@
 import numpy as np  # 넘파이 (관례적으로 np 라는 별명)
 img = np.array([[0, 0, 9, 9, 0, 0]] * 4, dtype=float)
 k = np.array([[1, -1], [1, -1]], dtype=float)
-# TODO 1: 이중 리스트 컴프리헨션 = 이중 for 문을 한 줄로 쓴 것:
-#         for i in range(3):        # 결과의 행 (위→아래로 3칸)
-#         for j in range(5):    # 결과의 열 (왼→오른쪽 5칸)
-#         img[i:i+2, j:j+2] (2×2 조각) 과 필터 k 를 곱해 모두 더한 값(sum) 하나
+# TODO 1: ① 결과는 3행 5열이에요 → 행 i 는 range(3), 열 j 는 range(5) 로 이중 반복해요
+#         ② 칸마다 2×2 조각 img[i:i+2, j:j+2] 에 필터 k 를 곱하고 .sum() 으로 모두 더해요
+#         ③ 이중 for 로 모으거나, 컴프리헨션 [[값 for j in range(5)] for i in range(3)] 을 np.array 로 감싸 만들어요
+#         ④ 결과를 출력하고, 필터가 [[-1, 1], [-1, 1]] 일 때와 부호를 비교해요
 
 # ▶ 이렇게 나오면 성공
 #   [[  0. -18.   0.  18.   0.]

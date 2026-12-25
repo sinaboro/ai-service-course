@@ -5,7 +5,7 @@ import cv2  # OpenCV: 영상 처리 도구
 from cvutil import imread, imwrite
 
 import os  # 운영체제 기능 (폴더 옮기기)
-os.chdir(Path(__file__).parent.parent)  # samples · images 폴더 가 있는 장 폴더로 이동 → 어디서 실행해도 같아요
+os.chdir(Path(__file__).parent.parent)  # samples · images 폴더가 있는 장 폴더로 이동 → 어디서 실행해도 같아요
 
 img = imread(Path("samples/beach_02.png"))      # 한글 경로도 되는 읽기 함수
 h, w = img.shape[:2]                            # 높이, 너비

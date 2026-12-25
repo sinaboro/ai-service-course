@@ -14,8 +14,10 @@ IMG = Path("images"); IMG.mkdir(exist_ok=True)   # 그림 저장 폴더 (없으�
 DATA = Path(__file__).parent.parent / "data"
 tips = pd.read_csv(DATA / "tips.csv")
 
-# TODO 1: 그래프 제목
-#         표로도 확인
+# TODO 1: ① tips.pivot_table 로 행 sex, 열 smoker, 값 total_bill 평균(aggfunc="mean")인 표 pt 를 만들어요
+#         ② sns.heatmap(pt, annot=True, fmt=".1f") 로 히트맵을 그리고 ax 에 담아요 (annot=True 는 칸에 숫자 쓰기)
+#         ③ ax.set_title() 로 제목을 붙이고 ax.figure.savefig(IMG / "q1_sex_smoker_heat.png") 로 저장해요
+#         ④ pt 를 .round(1) 해서 출력해 표로도 확인해요
 
 # ▶ 이렇게 나오면 성공
 #   smoker    No   Yes
