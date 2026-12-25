@@ -34,11 +34,11 @@ async def detect_api(file: UploadFile = File(...), conf: float = Form(0.25)):
     data = await file.read()
     if len(data) > MAX_BYTES:
         raise HTTPException(413, "5MB 이하 사진만 올릴 수 있어요")
-
-    # 3) 처리 시간 재기 시작
-    start = time.perf_counter()
-    # 바이트 → PIL 이미지 (RGB 3채널로 맞추기)
-    img = Image.open(io.BytesIO(data)).convert("RGB")
+    try:  # 3) 사진 열기 — 이름만 .png 이고 내용이 깨진 파일이면 except 로 가요
+        img = Image.open(io.BytesIO(data)).convert("RGB")  # 바이트 → PIL 이미지 (RGB 3채널)
+    except Exception:
+        raise HTTPException(400, "사진 파일을 읽을 수 없어요. 다른 사진을 골라 주세요")
+    start = time.perf_counter()  # 처리 시간 재기 시작
     boxes = detect(img, conf)
     result = draw(img, boxes)
     seconds = round(time.perf_counter() - start, 3)
