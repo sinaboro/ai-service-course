@@ -16,7 +16,7 @@ import cv2                                          # OpenCV: 영상 처리 도�
 import numpy as np                                  # 넘파이 (관례적으로 np 라는 별명)
 
 os.chdir(Path(__file__).parent)       # ⭐ 이 파일이 있는 폴더로 이동 → 아래는 영어 상대 경로만 사용
-
+os.makedirs("videos", exist_ok=True)  # 동영상을 저장할 폴더 만들기
 # ① 동영상 만들기: 병이 왼쪽에서 오른쪽으로 떠내려가는 3초 영상 (30fps)
 writer = cv2.VideoWriter("videos/float.mp4", cv2.VideoWriter_fourcc(*"mp4v"), 30, (320, 240))
 # 장면 90개(30fps × 3초)를 하나씩 그려 동영상에 쓰기

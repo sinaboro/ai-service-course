@@ -1,4 +1,4 @@
-// 문제2 — 아래 TODO 자리를 고쳐 완성해 보세요 (바탕: 원래 예제)
+// 문제2 — 아래 TODO 자리를 고친 뒤, static/js/app.js 의 내용을 이 파일로 바꿔서 실행해 보세요
 // app.js : 할 일 앱의 화면 동작 — 서버(FastAPI)와 fetch 로 대화해요
 // 구성: ① 서버 요청 함수  ② 화면 그리기  ③ 기능(목록 · 추가 · 완료 · 삭제)  ④ 이벤트 연결
 
@@ -54,7 +54,7 @@ function render(todos) {
     const title = document.createElement("span");   // 제목 글
     title.textContent = todo.title;           // textContent: 글자로만 넣어서 안전해요
 
-    // TODO 1 (여기에 더해요): 취소하면 null
+    // TODO 1 (여기에 더해요): title 에 dblclick 이벤트를 달아요 → prompt 로 새 제목을 받고(취소하면 null) renameTodo 부르기
     const del = document.createElement("button");   // 삭제 버튼
     del.className = "delete";                   // 빨간 삭제 버튼 모양
     del.textContent = "삭제";                   // 버튼 글자
@@ -100,8 +100,9 @@ async function toggleTodo(id, done) {
   }
 }
 
+// TODO 2 (여기에 더해요): renameTodo(id, title) 함수 — PATCH 로 title 을 보내고 loadTodos() 로 다시 그리기
+
 // 삭제 (DELETE)
-// TODO 2 (여기에 더해요): 서버 최신 목록으로 다시 그리기
 async function deleteTodo(id) {
   try {
     await request(`${API}/${id}`, { method: "DELETE" });

@@ -34,3 +34,8 @@ ai_deep_learning/06_객체탐지와_레이블링/beach_010.*
 **/연습문제_시작/결과_*.png
 **/연습문제_*/cafe_report.csv
 **/연습문제_*/titanic_ml.csv
+python/10_예외처리_파일_모듈/연습문제_*/squares.txt
+visualization/**/연습문제_*/images/
+# FastAPI 미니 프로젝트가 저장하는 데이터 파일
+fastapi/초급과정/06_미니_프로젝트/**/posts.json
+fastapi/초급과정/06_미니_프로젝트/**/data.json

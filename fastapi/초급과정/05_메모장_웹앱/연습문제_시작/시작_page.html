@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 문제 — 아래 TODO 자리를 고쳐 완성해 보세요 (바탕: 원래 예제) -->
+<!-- 5장 연습문제 시작 화면 (바탕: memo_page.html) — 아래 TODO 자리를 고쳐 완성해 보세요 -->
 <!-- 5장 메모장 화면: 4장에서 배운 fetch 로 메모장 API(GET · POST · PUT · DELETE)를 불러요 -->
 <html lang="ko">
 <head>
@@ -25,7 +25,7 @@
     <button type="submit">저장</button>         <!-- 누르면 form 의 submit 이벤트 -->
   </form>
   <p id="msg"></p>                              <!-- 오류 메시지 자리 -->
-  <!-- TODO 1 (여기를 고쳐요): 여기를 고치거나 코드를 더해요 -->
+  <!-- TODO 1 (여기를 고쳐요): 문제 2 — 아래 줄의 </b>개 뒤에 [모두 지우기] 버튼을 넣어요 (id 는 clear-btn) -->
   <p>메모 <b id="count">0</b>개</p>             <!-- b 안의 숫자를 JS 가 바꿔요 -->
   <ul id="list"></ul>                           <!-- JS 가 목록을 그릴 곳 -->
 
@@ -85,7 +85,7 @@
       loadMemos();
     }
 
-    // TODO 3 (여기에 더해요): 문제 2: [모두 지우기] — 실수로 누르지 않게 confirm 으로 한 번 더 묻기
+    // TODO 3 (여기에 더해요): 문제 2 — clear-btn 을 누르면 confirm 으로 한 번 묻고, DELETE /memos 를 보낸 뒤 loadMemos()
     loadMemos();                                      // 페이지가 열리면 목록부터
   </script>
 </body>
